@@ -1,0 +1,313 @@
+{
+  "restaurants": [
+    {
+      "id": "makati-aristocrat-jupiter",
+      "name": "The Aristocrat",
+      "branch": "Jupiter Street",
+      "area": "Makati",
+      "neighborhood": "Bel-Air",
+      "address": "Jupiter Street, Bel-Air, Makati",
+      "menuSource": "https://www.foodpanda.ph/restaurant/iqlr/the-aristocrat-restaurant-jupiter-street",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Sizzling Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 430},
+        {"name": "Lechon Kawali", "tags": ["lechon", "crispy pork belly"], "minPhp": 550}
+      ]
+    },
+    {
+      "id": "makati-fely-js-greenbelt",
+      "name": "Fely J’s Kitchen",
+      "branch": "Greenbelt 5",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "2nd Level, Greenbelt 5, Ayala Center, Makati",
+      "menuSource": "https://ljcrestaurant.com/restaurants/fely-js/",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Sizzling Sisig", "tags": ["sisig"]},
+        {"name": "Crispy Patang Bawang", "tags": ["crispy pata"]},
+        {"name": "Gising-Gising", "tags": ["gising gising"]}
+      ]
+    },
+    {
+      "id": "makati-generals-lechon-petron",
+      "name": "General’s Lechon",
+      "branch": "Petron Dasmariñas",
+      "area": "Makati",
+      "neighborhood": "Dasmariñas",
+      "address": "Petron station, EDSA corner Arnaiz Avenue, Makati",
+      "menuSource": "https://pickaroo.com/generals-lechon/products/generals-lechon-makati",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://www.traveloka.com/en-ph/explore/culinary/eat-ultimate-guide-ordering-lechon/64143",
+      "dishes": [
+        {"name": "Lechon", "tags": ["roast pork", "roast pig"], "minPhp": 480, "maxPhp": 1500},
+        {"name": "Lechon Sisig Meal", "tags": ["sisig", "lechon"], "minPhp": 185},
+        {"name": "Lechon Paksiw Meal", "tags": ["lechon", "paksiw"], "minPhp": 195}
+      ]
+    },
+    {
+      "id": "makati-gerrys-circuit",
+      "name": "Gerry’s Grill",
+      "branch": "Ayala Malls Circuit",
+      "area": "Makati",
+      "neighborhood": "Carmona",
+      "address": "Ayala Malls Circuit, Carmona, Makati",
+      "menuSource": "https://www.gerrysgrill.com/PH",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://portal.gerrysgrill.com/ph/",
+      "dishes": [
+        {"name": "Sizzling Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 220},
+        {"name": "Tokwa’t Lechon Kawali", "tags": ["lechon", "lechon kawali", "tofu"], "minPhp": 215, "maxPhp": 395},
+        {"name": "Lechon Kawali", "tags": ["lechon", "crispy pork belly"], "minPhp": 345}
+      ]
+    },
+    {
+      "id": "makati-locavore-valero",
+      "name": "Locavore",
+      "branch": "Valero",
+      "area": "Makati",
+      "neighborhood": "Salcedo Village",
+      "address": "Valero Street, Salcedo Village, Makati",
+      "menuSource": "https://pickaroo.com/locavore/products/locavore-makati",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://restaurantguru.com/Locavore-Makati-2",
+      "dishes": [
+        {"name": "Lechon Oyster Sisig", "tags": ["sisig", "lechon"], "minPhp": 672},
+        {"name": "Boneless Lechon Belly", "tags": ["lechon", "roast pork belly"], "minPhp": 861},
+        {"name": "Dinuguang Lechon", "tags": ["lechon", "dinuguan"], "minPhp": 990}
+      ]
+    },
+    {
+      "id": "makati-lubd-rooftop",
+      "name": "Lub d Manila Makati",
+      "branch": "Rooftop",
+      "area": "Makati",
+      "neighborhood": "Poblacion",
+      "address": "7820 Makati Avenue, Poblacion, Makati",
+      "menuSource": "https://lubd.com/wp-content/uploads/2025/12/Lub-d-Makati-NEW-MENU-2025.pdf#page=9",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://lubd.com/destination/manila-makati/contact/",
+      "dishes": [
+        {"name": "Lub d’s Pork Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 580}
+      ]
+    },
+    {
+      "id": "makati-manam-ayala-triangle",
+      "name": "Manam",
+      "branch": "Ayala Triangle",
+      "area": "Makati",
+      "neighborhood": "Salcedo Village",
+      "address": "Restaurant Arcade, Ayala Triangle Gardens, Makati",
+      "menuSource": "https://www.spot.ph/eatdrink/the-latest-eat-drink/107678/new-manam-flagship-store-opens-in-ayala-triangle-a5138-20240109",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "House Crispy Sisig", "tags": ["sisig", "pork sisig"]},
+        {"name": "Crispy Pancit Palabok", "tags": ["palabok", "pancit"]},
+        {"name": "Beef Short Rib and Watermelon Sinigang", "tags": ["sinigang", "watermelon sinigang"]}
+      ]
+    },
+    {
+      "id": "makati-manam-glorietta",
+      "name": "Manam",
+      "branch": "Glorietta 4",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "2nd Floor, Glorietta 4, Ayala Center, Makati",
+      "menuSource": "https://www.foodpanda.ph/restaurant/l95i/manam-glorietta-4",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "House Crispy Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 225, "fromPhp": true},
+        {"name": "House Squid Sisig", "tags": ["sisig", "squid sisig"], "minPhp": 245, "fromPhp": true},
+        {"name": "Sizzling Bangus Belly Sisig", "tags": ["sisig", "bangus sisig"], "minPhp": 255, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "makati-manam-greenbelt",
+      "name": "Manam",
+      "branch": "Greenbelt 3",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "2nd Level, Greenbelt 3, Ayala Center, Makati",
+      "menuSource": "https://www.foodpanda.ph/restaurant/q2if/manam-greenbelt-3",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "House Crispy Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 225, "fromPhp": true},
+        {"name": "House Squid Sisig", "tags": ["sisig", "squid sisig"], "minPhp": 245, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "makati-marudori-rockwell",
+      "name": "Marudori",
+      "branch": "8 Rockwell",
+      "area": "Makati",
+      "neighborhood": "Rockwell Center",
+      "address": "Ground Floor, 8 Rockwell, Hidalgo Drive, Makati",
+      "menuSource": "https://menusph.com/marudori-philippines-menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://nipponhasha.com/locations/",
+      "dishes": [
+        {"name": "Shoyu Paitan", "tags": ["ramen", "chicken ramen", "shoyu ramen"], "minPhp": 520}
+      ]
+    },
+    {
+      "id": "makati-marudori-salcedo",
+      "name": "Marudori",
+      "branch": "Salcedo Village",
+      "area": "Makati",
+      "neighborhood": "Salcedo Village",
+      "address": "Ground Floor, V. Corporate Centre, Soliman Street, Makati",
+      "menuSource": "https://menusph.com/marudori-philippines-menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://nipponhasha.com/locations/",
+      "dishes": [
+        {"name": "Shoyu Paitan", "tags": ["ramen", "chicken ramen", "shoyu ramen"]}
+      ]
+    },
+    {
+      "id": "makati-mendokoro-salcedo",
+      "name": "Mendokoro Ramenba",
+      "branch": "Salcedo Village",
+      "area": "Makati",
+      "neighborhood": "Salcedo Village",
+      "address": "Ground Floor, V. Corporate Centre, Soliman Street, Makati",
+      "menuSource": "https://nipponhasha.com/order-menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://nipponhasha.com/locations/",
+      "dishes": [
+        {"name": "Shoyu", "tags": ["ramen", "shoyu ramen", "tonkotsu"], "minPhp": 570},
+        {"name": "TanTanMen", "tags": ["ramen", "tan tan men"], "minPhp": 620},
+        {"name": "Super Chashu", "tags": ["ramen", "chashu ramen"], "minPhp": 750}
+      ]
+    },
+    {
+      "id": "makati-mesa-circuit",
+      "name": "MESA",
+      "branch": "Ayala Malls Circuit",
+      "area": "Makati",
+      "neighborhood": "Carmona",
+      "address": "Upper Ground Floor, Ayala Malls Circuit, Hippodromo Street, Makati",
+      "menuSource": "https://mesarestaurant.ph/menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://mesarestaurant.ph/our-stores/",
+      "dishes": [
+        {"name": "Crispchon", "tags": ["lechon", "crispy lechon", "roast pig"]}
+      ]
+    },
+    {
+      "id": "makati-mesa-greenbelt",
+      "name": "MESA",
+      "branch": "Greenbelt 5",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "Ground Floor, Greenbelt 5, Ayala Center, Makati",
+      "menuSource": "https://mesarestaurant.ph/menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://mesarestaurant.ph/our-stores/",
+      "dishes": [
+        {"name": "Crispchon", "tags": ["lechon", "crispy lechon", "roast pig"]}
+      ]
+    },
+    {
+      "id": "makati-mesa-one-ayala",
+      "name": "MESA",
+      "branch": "One Ayala",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "2nd Level, One Ayala, Ayala Center, Makati",
+      "menuSource": "https://mesarestaurant.ph/menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://mesarestaurant.ph/our-stores/",
+      "dishes": [
+        {"name": "Crispchon", "tags": ["lechon", "crispy lechon", "roast pig"]}
+      ]
+    },
+    {
+      "id": "makati-mesa-power-plant",
+      "name": "MESA",
+      "branch": "Power Plant Mall",
+      "area": "Makati",
+      "neighborhood": "Rockwell Center",
+      "address": "R2 Level, Power Plant Mall, Rockwell Center, Makati",
+      "menuSource": "https://mesarestaurant.ph/menu/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://mesarestaurant.ph/our-stores/",
+      "dishes": [
+        {"name": "Crispchon", "tags": ["lechon", "crispy lechon", "roast pig"]}
+      ]
+    },
+    {
+      "id": "makati-milky-way-arnaiz",
+      "name": "Milky Way Café",
+      "branch": "Arnaiz Avenue",
+      "area": "Makati",
+      "neighborhood": "San Lorenzo",
+      "address": "2nd Floor, Milky Way Building, 900 Arnaiz Avenue, Makati",
+      "menuSource": "https://milkywayrestaurant.com/",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Milky Way Halo-Halo", "tags": ["halo halo", "halo-halo", "dessert"]},
+        {"name": "Baby Crispy Pata", "tags": ["crispy pata"]},
+        {"name": "Milky Way Kare-Kare", "tags": ["kare kare", "kare-kare"]}
+      ]
+    },
+    {
+      "id": "makati-ramen-kuroda-paseo",
+      "name": "Ramen Kuroda",
+      "branch": "Paseo Center",
+      "area": "Makati",
+      "neighborhood": "Salcedo Village",
+      "address": "Paseo Center, Paseo de Roxas, Makati",
+      "menuSource": "https://www.foodpanda.ph/restaurant/i6xg/ramen-kuroda-paseo-center",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shiro Ramen", "tags": ["ramen", "tonkotsu"]},
+        {"name": "Kuro Ramen", "tags": ["ramen", "garlic ramen"]},
+        {"name": "Aka Ramen", "tags": ["ramen", "spicy ramen"]}
+      ]
+    },
+    {
+      "id": "makati-ramen-nagi-glorietta",
+      "name": "Ramen Nagi",
+      "branch": "Glorietta",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "Top of the Glo, Glorietta, Ayala Center, Makati",
+      "menuSource": "https://phmenuguide.com/ramen-nagi-menu-prices/",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://n-nagi.com/shop_overseas/",
+      "dishes": [
+        {"name": "Original King (Butao)", "tags": ["ramen", "tonkotsu", "butao"]},
+        {"name": "Red King", "tags": ["ramen", "spicy ramen"]}
+      ]
+    },
+    {
+      "id": "makati-sarsa-rada",
+      "name": "Sarsa Kitchen + Bar",
+      "branch": "Rada Street",
+      "area": "Makati",
+      "neighborhood": "Legazpi Village",
+      "address": "Rada Street, Legazpi Village, Makati",
+      "menuSource": "https://www.foodpanda.ph/restaurant/yl67/sarsa-kitchen-bar-rada-street",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://guide.michelin.com/en/metro-manila/makati-city_2329358/restaurant/sarsa",
+      "dishes": [
+        {"name": "3 Way Pork Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 605}
+      ]
+    },
+    {
+      "id": "makati-sentro-1771-greenbelt",
+      "name": "Sentro 1771",
+      "branch": "Greenbelt 5",
+      "area": "Makati",
+      "neighborhood": "Ayala Center",
+      "address": "Ground Floor, Greenbelt 5, Ayala Center, Makati",
+      "menuSource": "https://www.sentro1771.com/wp-content/uploads/2022/11/sentro-1771_a-la-carte-menu.pdf",
+      "checkedOn": "2026-12-12",
+      "locationSource": "https://www.sentro1771.com/product/sinigang-na-corned-beef/",
+      "dishes": [
+        {"name": "Pork Sisig", "tags": ["sisig"], "minPhp": 520},
+        {"name": "Sinigang na Corned Beef", "tags": ["sinigang", "corned beef"], "minPhp": 700}
+      ]
+    }
+  ]
+}

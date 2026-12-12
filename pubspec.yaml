@@ -1,0 +1,42 @@
+name: plate_notes
+description: A device-local food finder and journal.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  sembast: ^3.8.0
+  sembast_web: ^2.4.0
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/restaurants.json
+    - assets/images/sisig.jpg
+    - assets/images/mark.png
+    - assets/fonts/DMSans-OFL.txt
+    - assets/fonts/InstrumentSerif-OFL.txt
+    - assets/fonts/Roboto-LICENSE.txt
+  fonts:
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/DMSans-Variable.ttf
+    - family: Instrument Serif
+      fonts:
+        - asset: assets/fonts/InstrumentSerif-Regular.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
