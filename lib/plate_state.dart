@@ -22,7 +22,7 @@ class PlateState extends ChangeNotifier {
   final _savingBookmarks = <String>{};
   var _areaWrite = Future<void>.value();
   int _areaVersion = 0;
-  String area;
+  DiningArea area;
   bool areaSaveFailed = false;
 
   Map<String, Place> get places {
@@ -78,7 +78,7 @@ class PlateState extends ChangeNotifier {
   List<DishMatch> dishesFor(Place place) =>
       placeDishes(place, _tags, _visits.values);
 
-  void setArea(String value) {
+  void setArea(DiningArea value) {
     area = value;
     final version = ++_areaVersion;
     areaSaveFailed = false;
@@ -122,7 +122,7 @@ class PlateState extends ChangeNotifier {
     (known) =>
         normalizeKeyword(known.branchName) ==
             normalizeKeyword(place.branchName) &&
-        normalizeKeyword(known.area) == normalizeKeyword(place.area),
+        DiningArea.fromText(known.area) == DiningArea.fromText(place.area),
   );
 
   Future<void> addPlace(

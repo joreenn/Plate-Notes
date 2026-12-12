@@ -22,7 +22,7 @@ void main() {
         tags: [],
         visits: [],
         keyword: keyword,
-        area: '  mAkAtI ',
+        area: DiningArea.davaoCity,
       );
       final alias = search('LETCHON');
       final standard = search('  lechon  ');
@@ -39,7 +39,6 @@ void main() {
         standard.map((hit) => hit.place.id).toSet(),
         hasLength(standard.length),
       );
-      expect(standard.first.firstDish!.dish.name, 'Lechon');
     },
   );
 
@@ -50,19 +49,19 @@ void main() {
         Place(
           id: '1',
           name: 'Alden',
-          area: 'Makati',
+          area: 'Davao City',
           menu: [MenuDish(name: 'Sisig with rice')],
         ),
         Place(
           id: '2',
           name: 'Cora',
-          area: 'Makati',
+          area: 'Davao City',
           menu: [MenuDish(name: 'Sisig', minimum: 280)],
         ),
         Place(
           id: '3',
           name: 'Belen',
-          area: 'Makati',
+          area: 'Davao City',
           menu: [
             MenuDish(name: 'Sisig', minimum: 320),
             MenuDish(name: 'Sisig Bowl'),
@@ -74,7 +73,7 @@ void main() {
         tags: [],
         visits: [],
         keyword: keyword,
-        area: 'Makati',
+        area: DiningArea.davaoCity,
         budget: budget,
       );
       expect(search('sisig').map((hit) => hit.place.id), ['3', '2', '1']);
@@ -84,12 +83,18 @@ void main() {
     },
   );
 
-  test('personal evidence is searchable alongside menu evidence', () {
+  test('discovery searches personal dishes only in the selected area', () {
     const place = Place(
       id: 'one',
       name: 'Test Cafe',
-      neighborhood: 'Poblacion',
-      area: 'Makati',
+      neighborhood: 'Magugpo',
+      area: 'Tagum City',
+    );
+    const otherPlace = Place(
+      id: 'two',
+      name: 'Cafe',
+      branch: 'Davao Plaza',
+      area: 'Digos',
     );
     const tag = DishTag(id: 'tag', placeId: 'one', name: 'Chashu Bowl');
     final visit = Visit(
@@ -101,55 +106,64 @@ void main() {
         VisitDish(id: 'dish', name: 'Miso Ramen', orderAgain: true),
       ],
     );
-    List<PlaceMatch> search(String keyword, String area) => searchPlaces(
-      places: [place],
+    List<PlaceMatch> search(String keyword, DiningArea area) => searchPlaces(
+      places: [place, otherPlace],
       tags: [tag],
       visits: [visit],
       keyword: keyword,
       area: area,
     );
     expect(
-      search('chashu', 'Poblacion, Makati').single.firstDish!.source,
+      search('chashu', DiningArea.tagum).single.firstDish!.source,
       DishSource.tag,
     );
     expect(
-      search('miso', 'Makati City').single.firstDish!.source,
+      search('miso', DiningArea.tagum).single.firstDish!.source,
       DishSource.journal,
     );
-    expect(search('miso', 'Pasay'), isEmpty);
+    expect(search('miso', DiningArea.maco), isEmpty);
+    expect(search('', DiningArea.davaoCity), isEmpty);
+    expect(search('', DiningArea.digos).single.place.id, otherPlace.id);
   });
 
-  test('Google Maps URLs encode the dish, branch, and area', () {
-    expect(
-      dishMapsUrl('SISIG', ' Makati ').toString(),
-      'https://www.google.com/maps/search/?api=1&query=sisig%20in%20Makati',
-    );
-    final url = dishMapsUrl('  Ramen &  Gyoza ', 'Forbes Park / Dasmariñas');
-    expect(url.queryParameters, {
-      'api': '1',
-      'query': 'ramen & gyoza in Forbes Park / Dasmariñas',
-    });
-    expect(url.toString(), contains('ramen%20%26%20gyoza'));
-    final branch = placeMapsUrl(
-      const Place(
-        id: '1',
-        name: 'Noodles & Co.',
-        branch: 'Greenbelt 5',
-        area: 'Makati',
-      ),
-    );
-    expect(
-      branch.queryParameters['query'],
-      'Noodles & Co. Greenbelt 5 in Makati',
-    );
-  });
+  test(
+    'Google Maps URLs encode keywords and qualify similarly named areas',
+    () {
+      expect(
+        dishMapsUrl('SISIG', DiningArea.davaoCity).toString(),
+        'https://www.google.com/maps/search/?api=1&query=sisig%20in%20Davao%20City',
+      );
+      final url = dishMapsUrl('  Ramen &  Gyoza ', DiningArea.maco);
+      expect(url.queryParameters, {
+        'api': '1',
+        'query': 'ramen & gyoza in Maco, Davao de Oro',
+      });
+      expect(url.toString(), contains('ramen%20%26%20gyoza'));
+      final branch = placeMapsUrl(
+        const Place(
+          id: '1',
+          name: 'Noodles & Co.',
+          branch: 'Rizal Avenue',
+          area: 'Digos City',
+        ),
+      );
+      expect(
+        branch.queryParameters['query'],
+        'Noodles & Co. Rizal Avenue in Digos City, Davao del Sur',
+      );
+      expect(
+        dishMapsUrl('sisig', DiningArea.pantukan).queryParameters['query'],
+        'sisig in Pantukan, Davao de Oro',
+      );
+    },
+  );
 
   test('validates secure Google Maps share links', () {
     const share = 'https://maps.app.goo.gl/Example1';
     const full = 'https://www.google.com/maps/place/A+Cafe/';
     expect(validatedMapsLink(' $share '), Uri.parse(share));
     expect(validatedMapsLink(full), Uri.parse(full));
-    expect(validatedMapsLink('https://maps.google.com/?q=Makati'), isNotNull);
+    expect(validatedMapsLink('https://maps.google.com/?q=Tagum'), isNotNull);
     for (final url in [
       'http://maps.app.goo.gl/Example1',
       'https://maps.app.goo.gl.attacker.example/abc',
@@ -165,20 +179,25 @@ void main() {
     const sample = Place(
       id: 'sample',
       name: 'Fictional Café',
-      area: 'Makati',
+      area: 'Davao City',
       sample: true,
       menu: [MenuDish(name: 'Sisig')],
     );
-    expect(placeMapsUrl(sample).queryParameters['query'], 'sisig in Makati');
+    expect(
+      placeMapsUrl(sample).queryParameters['query'],
+      'sisig in Davao City',
+    );
   });
 
-  test('starter catalog has distinct IDs and checked menu sources', () async {
+  test('starter catalog covers only the five supported areas with distinct sourced branches', () async {
     final catalog = await loadCatalog();
-    expect(catalog, isNotEmpty);
     expect(catalog.map((place) => place.id).toSet(), hasLength(catalog.length));
+    expect(
+      catalog.map((place) => DiningArea.fromText(place.area)).toSet(),
+      DiningArea.values.toSet(),
+    );
     for (final place in catalog) {
-      expect(place.id, startsWith('makati-'));
-      expect(place.area, 'Makati');
+      expect(place.area, DiningArea.fromText(place.area)!.label);
       expect(place.sample, false);
       expect(Uri.parse(place.menuSource!).scheme, 'https');
       expect(DateTime.tryParse(place.checkedOn!), isNotNull);

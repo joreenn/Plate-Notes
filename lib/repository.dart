@@ -31,7 +31,7 @@ class LibrarySnapshot {
   final Set<String> bookmarks;
   final List<DishTag> tags;
   final Map<String, Visit> visits;
-  final String area;
+  final DiningArea area;
 }
 
 Future<List<Place>> loadCatalog() async {
@@ -90,12 +90,14 @@ class PlateRepository {
             dishesByVisit[row.key] ?? [],
           ),
       },
-      area: preferences?['area'] as String? ?? 'Makati',
+      area:
+          DiningArea.fromText(preferences?['area'] as String?) ??
+          DiningArea.defaultArea,
     );
   });
 
-  Future<void> setArea(String area) async {
-    await _preferences.record('search').put(_database, {'area': area});
+  Future<void> setArea(DiningArea area) async {
+    await _preferences.record('search').put(_database, {'area': area.label});
   }
 
   Future<void> addPlace(Place place, DishTag? tag, {required bool bookmark}) =>

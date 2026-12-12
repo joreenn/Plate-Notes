@@ -29,7 +29,7 @@ class _AddPlacePageState extends State<_AddPlacePage> {
   final _form = GlobalKey<FormState>();
   final _name = TextEditingController();
   final _branch = TextEditingController();
-  late final _area = TextEditingController(text: tidy(widget.state.area));
+  late DiningArea _area = widget.state.area;
   final _link = TextEditingController();
   final _tag = TextEditingController();
   late bool _bookmark = widget.bookmark;
@@ -38,7 +38,7 @@ class _AddPlacePageState extends State<_AddPlacePage> {
 
   @override
   void dispose() {
-    for (final controller in [_name, _branch, _area, _link, _tag]) {
+    for (final controller in [_name, _branch, _link, _tag]) {
       controller.dispose();
     }
     super.dispose();
@@ -50,7 +50,7 @@ class _AddPlacePageState extends State<_AddPlacePage> {
       id: 'local-${newId()}',
       name: tidy(_name.text),
       branch: tidy(_branch.text),
-      area: tidy(_area.text),
+      area: _area.label,
       mapsLink: validatedMapsLink(_link.text)?.toString(),
     );
     if (widget.state.hasPlace(place)) {
@@ -108,20 +108,11 @@ class _AddPlacePageState extends State<_AddPlacePage> {
                   : null,
             ),
             const SizedBox(height: 12),
-            TextFormField(
-              controller: _area,
-              enabled: !_saving,
-              maxLength: 100,
-              textCapitalization: TextCapitalization.words,
-              textInputAction: TextInputAction.next,
-              decoration: const InputDecoration(
-                labelText: 'Area',
-                hintText: 'e.g. Makati',
-                counterText: '',
-              ),
-              validator: (value) => tidy(value ?? '').isEmpty
-                  ? 'Enter the city or neighborhood.'
-                  : null,
+            AreaField(
+              area: _area,
+              onChanged: _saving
+                  ? null
+                  : (area) => setState(() => _area = area),
             ),
             const SizedBox(height: 12),
             TextFormField(

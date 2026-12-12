@@ -15,6 +15,32 @@ AppBar routeBar(BuildContext context, String title) => AppBar(
   title: Text(title),
 );
 
+class AreaField extends StatelessWidget {
+  const AreaField({super.key, required this.area, required this.onChanged});
+
+  final DiningArea area;
+  final ValueChanged<DiningArea>? onChanged;
+
+  @override
+  Widget build(BuildContext context) => DropdownButtonFormField<DiningArea>(
+    initialValue: area,
+    isExpanded: true,
+    decoration: const InputDecoration(
+      labelText: 'Area',
+      prefixIcon: Icon(Icons.place_outlined),
+    ),
+    items: [
+      for (final choice in DiningArea.values)
+        DropdownMenuItem(value: choice, child: Text(choice.label)),
+    ],
+    onChanged: onChanged == null
+        ? null
+        : (choice) {
+            if (choice != null) onChanged!(choice);
+          },
+  );
+}
+
 class PageBody extends StatelessWidget {
   const PageBody({
     super.key,

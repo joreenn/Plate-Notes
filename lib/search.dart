@@ -6,11 +6,6 @@ String normalizeKeyword(String text) =>
 bool _matches(String query, String candidate) =>
     query.split(' ').every(candidate.contains);
 
-bool _matchesArea(String query, Place place) => _matches(
-  query,
-  normalizeKeyword('${place.area} ${place.neighborhood} ${place.branch}'),
-);
-
 enum DishSource {
   menu('On the menu'),
   journal('From your journal'),
@@ -89,16 +84,13 @@ List<PlaceMatch> searchPlaces({
   required Iterable<DishTag> tags,
   required Iterable<Visit> visits,
   required String keyword,
-  required String area,
+  required DiningArea area,
   int? budget,
 }) {
-  final locationQuery = normalizeKeyword(area.replaceAll(',', ' '))
-      .replaceFirst(RegExp(r' city$'), '');
-  if (locationQuery.isEmpty) return const [];
   final query = normalizeKeyword(keyword);
   final results = <PlaceMatch>[];
   for (final place in places) {
-    if (!_matchesArea(locationQuery, place)) continue;
+    if (DiningArea.fromText(place.area) != area) continue;
     final dishes = placeDishes(place, tags, visits);
     final eligible = budget == null
         ? dishes

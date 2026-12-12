@@ -13,6 +13,39 @@ String newId() => List.generate(
 
 String tidy(String text) => text.trim().replaceAll(RegExp(r'\s+'), ' ');
 
+enum DiningArea {
+  davaoCity('Davao City', 'Davao City'),
+  tagum('Tagum', 'Tagum City, Davao del Norte'),
+  maco('Maco', 'Maco, Davao de Oro'),
+  pantukan('Pantukan', 'Pantukan, Davao de Oro'),
+  digos('Digos', 'Digos City, Davao del Sur');
+
+  const DiningArea(this.label, this.mapsLocation);
+
+  static const defaultArea = davaoCity;
+
+  final String label;
+  final String mapsLocation;
+
+  static DiningArea? fromText(String? value) {
+    final text = tidy(value ?? '').toLowerCase();
+    for (final area in values) {
+      if (text == area.label.toLowerCase() ||
+          text == area.mapsLocation.toLowerCase()) {
+        return area;
+      }
+    }
+    return switch (text) {
+      'davao' || 'davao city, davao del sur' => davaoCity,
+      'tagum city' || 'tagum, davao del norte' => tagum,
+      'digos city' || 'digos, davao del sur' => digos,
+      'maco, compostela valley' => maco,
+      'pantukan, compostela valley' => pantukan,
+      _ => null,
+    };
+  }
+}
+
 String pesos(int amount) => '₱${_integerFormat.format(amount)}';
 
 String formatSpend(int centavos) {

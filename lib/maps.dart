@@ -8,18 +8,20 @@ Uri _mapsSearch(String query) => Uri(
   query: 'api=1&query=${Uri.encodeComponent(query)}',
 );
 
-Uri dishMapsUrl(String keyword, String area) =>
-    _mapsSearch('${normalizeKeyword(keyword)} in ${tidy(area)}');
+Uri dishMapsUrl(String keyword, DiningArea area) =>
+    _mapsSearch('${normalizeKeyword(keyword)} in ${area.mapsLocation}');
 
 Uri placeMapsUrl(Place place, {String? dish}) {
+  final area = DiningArea.fromText(place.area)?.mapsLocation ?? place.area;
   if (place.sample) {
-    return dishMapsUrl(
+    final keyword = normalizeKeyword(
       dish ?? place.menu.firstOrNull?.name ?? place.name,
-      place.area,
     );
+    return _mapsSearch('$keyword in $area');
   }
+  final name = tidy('${place.name} ${place.branch}');
   return validatedMapsLink(place.mapsLink ?? '') ??
-      _mapsSearch('${tidy('${place.name} ${place.branch}')} in ${place.area}');
+      _mapsSearch('$name in $area');
 }
 
 Uri? validatedMapsLink(String input) {

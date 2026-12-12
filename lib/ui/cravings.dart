@@ -19,13 +19,11 @@ class CravingsPage extends StatefulWidget {
 
 class _CravingsPageState extends State<CravingsPage> {
   final _dish = TextEditingController();
-  late final _area = TextEditingController(text: widget.state.area);
   int? _budget;
 
   @override
   void dispose() {
     _dish.dispose();
-    _area.dispose();
     super.dispose();
   }
 
@@ -40,7 +38,7 @@ class _CravingsPageState extends State<CravingsPage> {
     builder: (context, _) {
       final state = widget.state;
       final dish = tidy(_dish.text);
-      final area = tidy(state.area);
+      final area = state.area;
       final places = state.cravings(dish, _budget);
       return PageBody(
         maxWidth: 1120,
@@ -50,7 +48,7 @@ class _CravingsPageState extends State<CravingsPage> {
           children: [
             _CravingPanel(
               dish: _dish,
-              area: _area,
+              area: area,
               onDishChanged: (_) => setState(() {}),
               onAreaChanged: state.setArea,
               onSuggested: _suggest,
@@ -64,7 +62,7 @@ class _CravingsPageState extends State<CravingsPage> {
                     ),
                   ),
                   TextButton(
-                    onPressed: () => state.setArea(_area.text),
+                    onPressed: () => state.setArea(area),
                     child: const Text('Retry'),
                   ),
                 ],
@@ -80,17 +78,11 @@ class _CravingsPageState extends State<CravingsPage> {
             const SizedBox(height: 14),
             if (places.isEmpty)
               EmptyNote(
-                icon: area.isEmpty
-                    ? Icons.place_outlined
-                    : Icons.search_off_rounded,
-                title: switch ((area.isEmpty, _budget != null)) {
-                  (true, _) => 'Choose an area',
-                  (_, true) => 'No places in this budget',
-                  _ => 'No places found nearby',
-                },
-                message: area.isEmpty
-                    ? 'Enter a city or neighborhood to see places near you.'
-                    : dish.isEmpty
+                icon: Icons.search_off_rounded,
+                title: _budget == null
+                    ? 'No places found nearby'
+                    : 'No places in this budget',
+                message: dish.isEmpty
                     ? 'Try a different area or enter a dish to search Google Maps.'
                     : 'Try a shorter dish name, change the filters, or search Google Maps.',
                 action: _budget == null
@@ -137,9 +129,9 @@ class _CravingPanel extends StatelessWidget {
   });
 
   final TextEditingController dish;
-  final TextEditingController area;
+  final DiningArea area;
   final ValueChanged<String> onDishChanged;
-  final ValueChanged<String> onAreaChanged;
+  final ValueChanged<DiningArea> onAreaChanged;
   final ValueChanged<String> onSuggested;
 
   @override
@@ -183,16 +175,7 @@ class _CravingPanel extends StatelessWidget {
                         ),
                 ),
               );
-              final areaField = TextField(
-                controller: area,
-                onChanged: onAreaChanged,
-                textInputAction: TextInputAction.search,
-                decoration: const InputDecoration(
-                  labelText: 'Area',
-                  hintText: 'e.g. Makati',
-                  prefixIcon: Icon(Icons.place_outlined),
-                ),
-              );
+              final areaField = AreaField(area: area, onChanged: onAreaChanged);
               if (fieldSize.maxWidth < 410 || scale > 1.3) {
                 return Column(
                   children: [dishField, const SizedBox(height: 10), areaField],
@@ -312,7 +295,7 @@ class _ResultsBar extends StatelessWidget {
 
   static const _budgets = [0, 300, 500, 800, 1200];
   final String dish;
-  final String area;
+  final DiningArea area;
   final int count;
   final int? budget;
   final ValueChanged<int?> onBudget;
@@ -332,11 +315,10 @@ class _ResultsBar extends StatelessWidget {
             style: editorial(35),
           ),
         ),
-        if (area.isNotEmpty)
-          Text(
-            '$count ${count == 1 ? 'place' : 'places'} in $area',
-            style: const TextStyle(color: InkColors.muted, fontSize: 14),
-          ),
+        Text(
+          '$count ${count == 1 ? 'place' : 'places'} in ${area.label}',
+          style: const TextStyle(color: InkColors.muted, fontSize: 14),
+        ),
       ],
     );
     final actions = Wrap(
@@ -375,7 +357,7 @@ class _ResultsBar extends StatelessWidget {
             ),
           ),
         ),
-        if (dish.isNotEmpty && area.isNotEmpty)
+        if (dish.isNotEmpty)
           FilledButton.icon(
             onPressed: () =>
                 openLink(context, dishMapsUrl(dish, area), 'Google Maps'),

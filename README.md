@@ -1,6 +1,6 @@
 # Plate Notes
 
-Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The starter catalog covers 21 Makati branches. Both people open the same link and start with the same catalog. Saved places, visits, dish tags, and photos live in each person’s browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
+Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The starter catalog covers 20 branches across Davao City, Tagum, Maco, Pantukan, and Digos. Cravings and Add a Place use those five areas, with Davao City as the default. Both people open the same link and start with the same catalog. Saved places, visits, dish tags, and photos live in each person’s browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
 
 ## Run and test
 
@@ -36,7 +36,7 @@ Each person should launch Plate Notes from their own Home Screen icon before sav
 
 ## Update the catalog
 
-Edit [assets/data/restaurants.json](assets/data/restaurants.json). Use one immutable `id` per branch. Keep the ID when a menu or an address changes. Each entry has the restaurant and branch names, city, optional neighborhood and address, an HTTPS `menuSource`, a `checkedOn` date in ISO format, and dishes with searchable `tags`. Use `locationSource` when the branch address comes from a separate source.
+Edit [assets/data/restaurants.json](assets/data/restaurants.json). Use one immutable `id` per branch. Keep the ID when a menu or an address changes. Each entry has the restaurant and branch names, a supported city or municipality, optional neighborhood and address, an HTTPS `menuSource`, a `checkedOn` date in ISO format, and dishes with searchable `tags`. Use `locationSource` when the branch address comes from a separate source.
 
 Use `minPhp` for a confirmed price, `maxPhp` when a verified range has an upper bound, and `fromPhp: true` for a menu that only gives a starting price. Prices are menu snapshots, including delivery prices where the source is a delivery menu. Leave the price fields out when a price can’t be verified. The budget filter uses the lowest listed price. Set `sample: true` on any fictional fixture so the app labels it and opens a general dish-and-area Maps search.
 
