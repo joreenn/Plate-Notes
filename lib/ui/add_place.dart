@@ -9,17 +9,31 @@ Future<Place?> showAddPlace(
   BuildContext context,
   PlateState state, {
   bool bookmark = true,
+  String initialDish = '',
+  String parentTitle = 'Want to Try',
 }) => Navigator.of(context).push<Place>(
   MaterialPageRoute(
-    builder: (_) => _AddPlacePage(state: state, bookmark: bookmark),
+    builder: (_) => _AddPlacePage(
+      state: state,
+      bookmark: bookmark,
+      initialDish: initialDish,
+      parentTitle: parentTitle,
+    ),
   ),
 );
 
 class _AddPlacePage extends StatefulWidget {
-  const _AddPlacePage({required this.state, required this.bookmark});
+  const _AddPlacePage({
+    required this.state,
+    required this.bookmark,
+    required this.initialDish,
+    required this.parentTitle,
+  });
 
   final PlateState state;
   final bool bookmark;
+  final String initialDish;
+  final String parentTitle;
 
   @override
   State<_AddPlacePage> createState() => _AddPlacePageState();
@@ -31,7 +45,9 @@ class _AddPlacePageState extends State<_AddPlacePage> {
   final _branch = TextEditingController();
   late DiningArea _area = widget.state.area;
   final _link = TextEditingController();
-  final _tag = TextEditingController();
+  late final _tag = TextEditingController(
+    text: widget.initialDish.characters.take(100).join(),
+  );
   late bool _bookmark = widget.bookmark;
   var _saving = false;
   String? _error;
@@ -83,7 +99,7 @@ class _AddPlacePageState extends State<_AddPlacePage> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: routeBar(context, 'Want to Try'),
+    appBar: routeBar(context, widget.parentTitle),
     body: PageBody(
       maxWidth: 620,
       child: Form(

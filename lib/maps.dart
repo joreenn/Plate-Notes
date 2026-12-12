@@ -9,7 +9,7 @@ Uri _mapsSearch(String query) => Uri(
 );
 
 Uri dishMapsUrl(String keyword, DiningArea area) =>
-    _mapsSearch('${normalizeKeyword(keyword)} in ${area.mapsLocation}');
+    _mapsSearch('${cravingPhrase(keyword, area)} in ${area.mapsLocation}');
 
 Uri placeMapsUrl(Place place, {String? dish}) {
   final area = DiningArea.fromText(place.area)?.mapsLocation ?? place.area;

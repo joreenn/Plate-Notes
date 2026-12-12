@@ -317,6 +317,215 @@
       ]
     },
     {
+      "id": "davao-pares-dabaw-matina",
+      "name": "Pares Dabaw",
+      "branch": "Matina",
+      "neighborhood": "Matina Crossing",
+      "address": "WET SRHI Building, Matina Pangi Road, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/eg7l/pares-dabaw-matina",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pork Pares Overload Solo", "tags": ["pares", "pork pares", "rice meal"], "minPhp": 129, "fromPhp": true},
+        {"name": "Pork Sisig Solo", "tags": ["sisig", "pork sisig"], "minPhp": 125, "fromPhp": true},
+        {"name": "Pork Siomai Rice Bowl", "tags": ["siomai", "dumplings", "rice bowl"], "minPhp": 79, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-bmac-mount-apo",
+      "name": "B-Mac Pares Usok",
+      "branch": "Mount Apo Street",
+      "neighborhood": "Poblacion",
+      "address": "Mount Apo Street, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/ds2a/b-mac-pares-usok-mount-apo-street",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Regular Pares", "tags": ["pares", "beef pares"], "minPhp": 98, "fromPhp": true},
+        {"name": "Mami Pares", "tags": ["pares", "mami", "noodle soup"], "minPhp": 112, "fromPhp": true},
+        {"name": "Davao Doc Sisig", "tags": ["sisig"], "minPhp": 279, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-olengs-palma-gil",
+      "name": "Oleng’s Lapaz Batchoy",
+      "branch": "Palma Gil Street",
+      "address": "Palma Gil Street, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/ydzu/olengs-lapaz-batchoy-palma-gil-street",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Pares", "tags": ["pares", "braised beef"], "minPhp": 100},
+        {"name": "Lapaz Batchoy Special", "tags": ["batchoy", "noodle soup"], "minPhp": 120},
+        {"name": "Palabok 4G", "tags": ["palabok", "pancit", "noodles"], "minPhp": 90},
+        {"name": "Pancit Canton with Boiled Egg and Bread", "tags": ["pancit", "noodles"], "minPhp": 80},
+        {"name": "Beef Tapa with Egg and Rice", "tags": ["tapa", "silog", "breakfast"], "minPhp": 140}
+      ]
+    },
+    {
+      "id": "davao-neris-eatery",
+      "name": "Neri’s Eatery",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/dq2z/neris-eatery-davao-del-sur",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Pares", "tags": ["pares", "braised beef"], "minPhp": 160},
+        {"name": "Lomi", "tags": ["noodle soup", "pancit lomi"], "minPhp": 170, "fromPhp": true},
+        {"name": "Sinigang Baboy", "tags": ["sinigang", "pork soup"], "minPhp": 180},
+        {"name": "Beef Caldereta", "tags": ["caldereta", "beef stew"], "minPhp": 270}
+      ]
+    },
+    {
+      "id": "davao-muyongs-mintal",
+      "name": "Muyong’s Bar & Grill",
+      "branch": "Mintal",
+      "neighborhood": "Mintal",
+      "address": "429-D Rubia Street, Mintal, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/f7yz/muyongs-bar-and-grill-mintal",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Chicken Adobo", "tags": ["adobo", "manok"], "minPhp": 390},
+        {"name": "Kinilaw Fish", "tags": ["kinilaw", "seafood"], "minPhp": 260},
+        {"name": "Tapsilog", "tags": ["silog", "beef tapa", "breakfast"], "minPhp": 150},
+        {"name": "Siomai", "tags": ["dumplings"], "minPhp": 150}
+      ]
+    },
+    {
+      "id": "davao-colasas-langub",
+      "name": "Colasas BBQ",
+      "branch": "Langub",
+      "neighborhood": "Langub",
+      "address": "Langub, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/otw8/colasas-bbq-langub",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pork BBQ", "tags": ["barbecue", "pork skewer"], "minPhp": 75},
+        {"name": "Lumpia Shanghai (Small)", "tags": ["lumpia", "spring rolls"], "minPhp": 208},
+        {"name": "Pancit Canton (Small)", "tags": ["pancit", "noodles"], "minPhp": 248},
+        {"name": "Broiler Lechon Manok", "tags": ["lechon", "litson manok", "roast chicken"]}
+      ]
+    },
+    {
+      "id": "davao-sunburst-abreeza",
+      "name": "Sunburst Fried Chicken",
+      "branch": "Abreeza Mall",
+      "neighborhood": "Bajada",
+      "address": "Second Floor, Abreeza Mall, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/q5rp/sunburst-fried-chicken-davao",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Sunny Solo Thigh", "tags": ["fried chicken", "chicken thigh"], "minPhp": 200},
+        {"name": "Pancit Canton (Small)", "tags": ["pancit", "noodles"]},
+        {"name": "Lumpia Shanghai (Small)", "tags": ["lumpia", "spring rolls"]}
+      ]
+    },
+    {
+      "id": "davao-maxs-abreeza",
+      "name": "Max’s Restaurant",
+      "branch": "Abreeza Mall",
+      "neighborhood": "Bajada",
+      "address": "Abreeza Mall, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/b0vn/maxs-restaurant-abreeza-davao",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Regular Fried Chicken", "tags": ["fried chicken"], "minPhp": 426, "fromPhp": true},
+        {"name": "All-Beef Kare-Kare", "tags": ["kare-kare", "beef stew"], "minPhp": 1009, "fromPhp": true},
+        {"name": "Vegetable Kare-Kare", "tags": ["kare-kare", "vegetable stew"], "minPhp": 605, "fromPhp": true},
+        {"name": "Sizzling Tofu", "tags": ["tofu", "tokwa"], "minPhp": 462}
+      ]
+    },
+    {
+      "id": "davao-maggz-matina",
+      "name": "MAGGZ-Silog",
+      "branch": "Matina",
+      "neighborhood": "Matina Crossing",
+      "address": "MCPOD 2 Building, McArthur Highway, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/zezg/maggz-silog-matina",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Tapsilog", "tags": ["silog", "beef tapa", "breakfast"], "minPhp": 348, "fromPhp": true},
+        {"name": "Pork Sisig Meal", "tags": ["sisig", "pork sisig"], "minPhp": 258},
+        {"name": "Spanish Latte", "tags": ["coffee", "espresso"], "minPhp": 158},
+        {"name": "Blueberry Matcha", "tags": ["matcha", "green tea"], "minPhp": 208}
+      ]
+    },
+    {
+      "id": "davao-pizza-avenue-obrero",
+      "name": "Pizza Avenue",
+      "branch": "Obrero",
+      "neighborhood": "Obrero",
+      "address": "Obrero, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/d2ja/pizza-avenue-obrero-d2ja",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Spicy Pepperoni & Beef Pizza", "tags": ["pizza", "pepperoni"], "minPhp": 469, "fromPhp": true},
+        {"name": "Ham & Cheese Thin Crust Pizza", "tags": ["pizza", "thin crust"], "minPhp": 269, "fromPhp": true},
+        {"name": "Feast of 6 Penne Pasta", "tags": ["pasta", "penne"], "minPhp": 499, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-gong-cha-abreeza",
+      "name": "Gong cha",
+      "branch": "Abreeza Mall",
+      "neighborhood": "Bajada",
+      "address": "Abreeza Mall, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/r6cv/gong-cha-abreeza-mall",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "House Special Matcha Milk Tea", "tags": ["milk tea", "matcha", "green tea"], "minPhp": 145, "fromPhp": true},
+        {"name": "Mango Milk Tea", "tags": ["milk tea", "mango"], "minPhp": 140, "fromPhp": true},
+        {"name": "Strawberry Milk Tea", "tags": ["milk tea", "strawberry"], "minPhp": 130, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-bulk-pack-burger-bajada",
+      "name": "Bulk Pack Burger Station",
+      "branch": "Bajada",
+      "neighborhood": "Bajada",
+      "address": "Davao Central Convenience Store, J.P. Laurel Avenue, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/n6qz/bulk-pack-burger-station-bajada-n6qz",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Cheese Burger", "tags": ["burger", "cheeseburger", "beef burger"]}
+      ]
+    },
+    {
+      "id": "davao-blooming-days-loyola",
+      "name": "Blooming Days Bistro",
+      "branch": "Loyola Street",
+      "neighborhood": "Poblacion",
+      "address": "Door 1, JJ’s Commune, Loyola Street, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://cafe-blooming-days.catalog.kyte.site/food-fanda",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Cheese Burger", "tags": ["burger", "cheeseburger", "beef burger"]}
+      ]
+    },
+    {
+      "id": "davao-jonna-diversion",
+      "name": "Jonna Native Chicken & Seafoods Grill",
+      "branch": "Diversion Road",
+      "address": "Diversion Road, Davao City",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/d4je/jonna-native-chicken-and-seafoods-grill-davao-city-diversion-road",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Sinigang na Hipon", "tags": ["sinigang", "shrimp", "seafood soup"], "minPhp": 285},
+        {"name": "Fried Chicken", "tags": ["fried chicken"], "minPhp": 285},
+        {"name": "Chicken Sisig", "tags": ["sisig", "chicken sisig"], "minPhp": 275},
+        {"name": "Adobo Hito with Tausi", "tags": ["adobo", "catfish", "seafood"], "minPhp": 95}
+      ]
+    },
+    {
       "id": "tagum-berns-robinsons",
       "name": "Bern’s Halo-Halo & Desserts",
       "branch": "Robinsons Place Tagum",
@@ -401,6 +610,65 @@
       ]
     },
     {
+      "id": "tagum-sgl-terminal",
+      "name": "SGL Coffee Shop",
+      "branch": "Tagum Terminal",
+      "address": "Maharlika Street, Santa Cruz Avenue, Tagum City",
+      "area": "Tagum",
+      "menuSource": "https://www.foodpanda.ph/restaurant/vlb0/sgl-coffee-shop-tagum-terminal-vlb0",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Bulalo", "tags": ["bulalo", "beef soup"], "minPhp": 285},
+        {"name": "Beef Halang-Halang", "tags": ["halang halang", "spicy beef soup"], "minPhp": 265},
+        {"name": "Chicken Pancit with Rice", "tags": ["pancit", "noodles"]},
+        {"name": "Americano Hot Coffee", "tags": ["coffee", "americano"], "minPhp": 99},
+        {"name": "Spanish Latte", "tags": ["coffee", "espresso"], "minPhp": 129}
+      ]
+    },
+    {
+      "id": "tagum-ncafe-apokon",
+      "name": "N’Cafe",
+      "branch": "Apokon",
+      "neighborhood": "Apokon",
+      "address": "Apokon, Tagum City",
+      "area": "Tagum",
+      "menuSource": "https://www.foodpanda.ph/restaurant/xshi/ncafe-apokon-xshi",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Sizzling Sisig", "tags": ["sisig"], "minPhp": 270, "fromPhp": true},
+        {"name": "Beefy Spaghetti", "tags": ["spaghetti", "pasta"], "minPhp": 254},
+        {"name": "Classic Carbonara Bacon", "tags": ["carbonara", "pasta"], "minPhp": 232},
+        {"name": "Sisig Nachos", "tags": ["sisig", "nachos"], "minPhp": 196}
+      ]
+    },
+    {
+      "id": "tagum-eats-yaka",
+      "name": "Eat’s Yaka",
+      "area": "Tagum",
+      "menuSource": "https://www.foodpanda.ph/restaurant/zvsl/eats-yaka-tagum",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Bulalo", "tags": ["bulalo", "beef soup"], "minPhp": 450},
+        {"name": "Pork Sotanghon Soup", "tags": ["sotanghon", "noodle soup"], "minPhp": 360},
+        {"name": "Chicken Sotanghon Soup", "tags": ["sotanghon", "noodle soup"], "minPhp": 350}
+      ]
+    },
+    {
+      "id": "tagum-shakeys-robinsons",
+      "name": "Shakey’s Pizza",
+      "branch": "Robinsons Place Tagum",
+      "neighborhood": "Visayan Village",
+      "address": "Robinsons Place Tagum, Visayan Village, Tagum City",
+      "area": "Tagum",
+      "menuSource": "https://www.foodpanda.ph/restaurant/y9rn/shakeys-pizza-robinsons-place-tagum",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pepperoni Thin Crust Pizza", "tags": ["pizza", "pepperoni"], "minPhp": 470, "fromPhp": true},
+        {"name": "Creamy Spinach Thin Crust Pizza", "tags": ["pizza", "spinach"], "minPhp": 519, "fromPhp": true},
+        {"name": "Hawaiian Delight Thin Crust Pizza", "tags": ["pizza", "hawaiian"], "minPhp": 470, "fromPhp": true}
+      ]
+    },
+    {
       "id": "maco-berns-poblacion",
       "name": "Bern’s Halo-Halo & Desserts",
       "branch": "Poblacion",
@@ -424,6 +692,32 @@
       "checkedOn": "2026-12-12",
       "dishes": [
         {"name": "Bulalugaw", "tags": ["lugaw", "bulalo", "porridge"]}
+      ]
+    },
+    {
+      "id": "maco-mateaus-poblacion",
+      "name": "Mateau’s Cafe",
+      "branch": "Rider’s Rendezvous",
+      "neighborhood": "Poblacion",
+      "address": "Rider’s Rendezvous, National Highway, Poblacion, Maco",
+      "area": "Maco",
+      "menuSource": "https://www.restaurants10.com/PH/Maco/101621961262807/Mateau%27s-Cafe-MACO",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Iced Salted Caramel Coffee", "tags": ["coffee", "iced coffee", "salted caramel"]}
+      ]
+    },
+    {
+      "id": "maco-goodgrub-binuangan",
+      "name": "The GoodGrub AL",
+      "branch": "Binuangan",
+      "neighborhood": "Binuangan",
+      "address": "Purok Masunurin 2, Binuangan, Maco",
+      "area": "Maco",
+      "menuSource": "https://www.restaurants10.com/PH/Maco/605915092596486/The-GoodGrub-Al",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pancit Canton with Rice", "tags": ["pancit", "noodles", "rice meal"]}
       ]
     },
     {
@@ -483,6 +777,32 @@
       ]
     },
     {
+      "id": "pantukan-shiela-bonifacio",
+      "name": "Shiela Siomai, Pastel & Crispy Chicken",
+      "branch": "Bonifacio Street",
+      "address": "Bonifacio Street, Pantukan",
+      "area": "Pantukan",
+      "menuSource": "https://foodrunnersph.com/pantukan/store/shiela-siomai-pastel-crispy-chicken",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Pares with Rice", "tags": ["pares", "beef pares", "rice meal"], "minPhp": 50},
+        {"name": "Beef Mami", "tags": ["mami", "noodle soup"], "minPhp": 30},
+        {"name": "Siomai (1 Piece)", "tags": ["siomai", "dumplings"], "minPhp": 5},
+        {"name": "Crispy Chicken", "tags": ["fried chicken", "crispy chicken"]}
+      ]
+    },
+    {
+      "id": "pantukan-minute-burger",
+      "name": "Minute Burger",
+      "area": "Pantukan",
+      "menuSource": "https://foodrunnersph.com/pantukan/store/minute-burger",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Buy 1 Take 1 Cheesy Burger + Drinks", "tags": ["burger", "cheeseburger"], "minPhp": 76},
+        {"name": "Buy 1 Take 1 Bacon Cheese Burger + Drinks", "tags": ["burger", "cheeseburger", "bacon"], "minPhp": 120}
+      ]
+    },
+    {
       "id": "digos-boss-g-roxas",
       "name": "Boss G Digos Finest Lechon",
       "branch": "Roxas Extension",
@@ -503,7 +823,9 @@
       "checkedOn": "2026-12-12",
       "dishes": [
         {"name": "Pork Sisig", "tags": ["sisig"], "minPhp": 127, "fromPhp": true},
-        {"name": "Bangus Sisig", "tags": ["sisig", "bangus"], "minPhp": 163, "fromPhp": true}
+        {"name": "Bangus Sisig", "tags": ["sisig", "bangus"], "minPhp": 163, "fromPhp": true},
+        {"name": "Chicken Inasal Paa", "tags": ["chicken inasal", "grilled chicken"]},
+        {"name": "Pork BBQ", "tags": ["barbecue", "pork skewer"]}
       ]
     },
     {
@@ -515,6 +837,50 @@
       "checkedOn": "2026-12-12",
       "dishes": [
         {"name": "Shichiryu Chicken", "tags": ["ramen", "chicken ramen"], "minPhp": 499}
+      ]
+    },
+    {
+      "id": "digos-hapag-lim",
+      "name": "Hapag Digos",
+      "branch": "Lim Street",
+      "address": "Lim Street, Digos City",
+      "area": "Digos",
+      "menuSource": "https://www.foodpanda.ph/restaurant/xkdo/hapag-digos-lim-street",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pancit Canton", "tags": ["pancit", "noodles"], "minPhp": 330, "fromPhp": true},
+        {"name": "Pork Sisig", "tags": ["sisig", "pork sisig"], "minPhp": 320},
+        {"name": "Iced Spanish Latte", "tags": ["coffee", "espresso"], "minPhp": 210},
+        {"name": "Fried Chicken", "tags": ["fried chicken"], "minPhp": 380},
+        {"name": "Signature Lumpiang Shanghai (10 Pieces)", "tags": ["lumpia", "spring rolls"], "minPhp": 280}
+      ]
+    },
+    {
+      "id": "digos-albertos-first-crumb",
+      "name": "Alberto’s Pizza",
+      "branch": "First Crumb Street",
+      "neighborhood": "Zone 2",
+      "address": "First Crumb Street, Zone 2, Digos City",
+      "area": "Digos",
+      "menuSource": "https://www.foodpanda.ph/restaurant/jgf9/albertos-pizza-digos-2-first-crumb",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pizza Supreme", "tags": ["pizza"], "minPhp": 240, "fromPhp": true},
+        {"name": "Creamy Cheese Pizza", "tags": ["pizza", "cheese"], "minPhp": 192, "fromPhp": true},
+        {"name": "Classic Milk Tea", "tags": ["milk tea"]}
+      ]
+    },
+    {
+      "id": "digos-chaofan-rizal",
+      "name": "Chaofan & Fried Foods Hub",
+      "branch": "Rizal Avenue",
+      "area": "Digos",
+      "address": "Rizal Avenue, Digos City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/qavb/chaofan-and-fried-foods-hub-rizal-ave",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Beef Pares", "tags": ["pares", "braised beef"], "minPhp": 90},
+        {"name": "Noodle Pares", "tags": ["pares", "mami", "noodle soup"], "minPhp": 90}
       ]
     },
     {

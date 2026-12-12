@@ -126,6 +126,88 @@ void main() {
     expect(search('', DiningArea.digos).single.place.id, otherPlace.id);
   });
 
+  test('cravings combine words from the dish, tags, and restaurant', () {
+    const place = Place(
+      id: 'olengs',
+      name: 'Oleng’s Café',
+      area: 'Davao City',
+      menu: [
+        MenuDish(name: 'Beef Pares', tags: ['braised beef', 'rice bowl']),
+        MenuDish(name: 'Pancit Bihon'),
+      ],
+    );
+    List<PlaceMatch> search(String keyword) => searchPlaces(
+      places: [place],
+      tags: [],
+      visits: [],
+      keyword: keyword,
+      area: DiningArea.davaoCity,
+    );
+
+    for (final keyword in [
+      'Where can I get beef-páres in Davao City?',
+      'Davao City pares',
+      'braised beef rice bowl nearby',
+      'pares at Olengs cafe',
+    ]) {
+      final result = search(keyword).single;
+      expect(result.firstDish?.dish.name, 'Beef Pares', reason: keyword);
+      expect(result.approximate, false, reason: keyword);
+    }
+    expect(search('pansit').single.firstDish?.dish.name, 'Pancit Bihon');
+    expect(search('pares pancit'), isEmpty);
+    expect(search('pares in Tagum'), isEmpty);
+    expect(search('?'), isEmpty);
+  });
+
+  test('a single typo can recover a dish without bypassing area or budget', () {
+    const places = [
+      Place(
+        id: 'davao',
+        name: 'Pares House',
+        area: 'Davao City',
+        menu: [MenuDish(name: 'Beef Pares', minimum: 140)],
+      ),
+      Place(
+        id: 'similar',
+        name: 'French Bakery',
+        area: 'Davao City',
+        menu: [MenuDish(name: 'Paris Toast', minimum: 90)],
+      ),
+      Place(
+        id: 'tagum',
+        name: 'Pares House',
+        area: 'Tagum',
+        menu: [MenuDish(name: 'Beef Pares', minimum: 90)],
+      ),
+    ];
+    List<PlaceMatch> search(String keyword, [int? budget]) => searchPlaces(
+      places: places,
+      tags: [],
+      visits: [],
+      keyword: keyword,
+      area: DiningArea.davaoCity,
+      budget: budget,
+    );
+
+    for (final keyword in [
+      'beef paers',
+      'beef paress',
+      'beef pres',
+      'beef parez',
+    ]) {
+      final result = search(keyword).single;
+      expect(result.place.id, 'davao', reason: keyword);
+      expect(result.approximate, true, reason: keyword);
+      expect(result.firstDish?.source, DishSource.menu, reason: keyword);
+    }
+    expect(search('pares').single.approximate, false);
+    expect(search('pares', 100), isEmpty);
+    expect(search('beef paers', 100), isEmpty);
+    expect(search('beif paers'), isEmpty);
+    expect(search('unlistedqzxv'), isEmpty);
+  });
+
   test(
     'Google Maps URLs encode keywords and qualify similarly named areas',
     () {
@@ -154,6 +236,13 @@ void main() {
       expect(
         dishMapsUrl('sisig', DiningArea.pantukan).queryParameters['query'],
         'sisig in Pantukan, Davao de Oro',
+      );
+      expect(
+        dishMapsUrl(
+          'Where can I get pares in Digos City?',
+          DiningArea.digos,
+        ).queryParameters['query'],
+        'pares in Digos City, Davao del Sur',
       );
     },
   );
@@ -237,4 +326,44 @@ void main() {
       expect(hit.firstDish?.source, DishSource.menu);
     }
   });
+
+  test(
+    'the catalog covers pares and other common cravings across the five areas',
+    () async {
+      final catalog = await loadCatalog();
+      List<PlaceMatch> search(String keyword, DiningArea area) => searchPlaces(
+        places: catalog,
+        tags: [],
+        visits: [],
+        keyword: keyword,
+        area: area,
+      );
+
+      final pares = search('pares', DiningArea.davaoCity);
+      expect(pares.length, greaterThanOrEqualTo(4));
+      expect(pares.map((hit) => hit.place.id).toSet(), hasLength(pares.length));
+      for (final (keyword, area) in [
+        ('pares', DiningArea.davaoCity),
+        ('silogs', DiningArea.davaoCity),
+        ('pansit', DiningArea.davaoCity),
+        ('milktea', DiningArea.davaoCity),
+        ('bulalo', DiningArea.tagum),
+        ('pizza', DiningArea.tagum),
+        ('coffee', DiningArea.maco),
+        ('pares', DiningArea.pantukan),
+        ('burger', DiningArea.pantukan),
+        ('pizza', DiningArea.digos),
+        ('bar-b-q', DiningArea.digos),
+        ('pares', DiningArea.digos),
+      ]) {
+        final hits = search(keyword, area);
+        expect(hits, isNotEmpty, reason: '$keyword in ${area.label}');
+        for (final hit in hits) {
+          expect(hit.place.area, area.label);
+          expect(hit.approximate, false);
+          expect(hit.firstDish?.source, DishSource.menu);
+        }
+      }
+    },
+  );
 }

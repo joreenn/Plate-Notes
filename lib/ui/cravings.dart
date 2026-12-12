@@ -4,6 +4,7 @@ import '../maps.dart';
 import '../models.dart';
 import '../plate_state.dart';
 import '../search.dart';
+import 'add_place.dart';
 import 'common.dart';
 import 'restaurant.dart';
 import 'theme.dart';
@@ -40,6 +41,14 @@ class _CravingsPageState extends State<CravingsPage> {
       final dish = tidy(_dish.text);
       final area = state.area;
       final places = state.cravings(dish, _budget);
+      final mapsSearch = dish.isEmpty
+          ? null
+          : FilledButton.icon(
+              onPressed: () =>
+                  openLink(context, dishMapsUrl(dish, area), 'Google Maps'),
+              icon: const Icon(Icons.map_outlined, size: 19),
+              label: const Text('Search Google Maps'),
+            );
       return PageBody(
         maxWidth: 1120,
         scrollKey: const PageStorageKey('cravings'),
@@ -72,6 +81,8 @@ class _CravingsPageState extends State<CravingsPage> {
               dish: dish,
               area: area,
               count: places.length,
+              approximate: places.firstOrNull?.approximate ?? false,
+              mapsSearch: places.isEmpty ? null : mapsSearch,
               budget: _budget,
               onBudget: (budget) => setState(() => _budget = budget),
             ),
@@ -80,16 +91,39 @@ class _CravingsPageState extends State<CravingsPage> {
               EmptyNote(
                 icon: Icons.search_off_rounded,
                 title: _budget == null
-                    ? 'No places found nearby'
+                    ? 'No local matches'
                     : 'No places in this budget',
-                message: dish.isEmpty
-                    ? 'Try a different area or enter a dish to search Google Maps.'
-                    : 'Try a shorter dish name, change the filters, or search Google Maps.',
-                action: _budget == null
+                message: _budget != null
+                    ? 'Clear the budget to include dishes with higher or unknown prices.'
+                    : dish.isEmpty
+                    ? 'Enter a dish or choose another area.'
+                    : 'Search Google Maps in ${area.label}, or add a place and dish tag to find it here next time.',
+                action: mapsSearch == null && _budget == null
                     ? null
-                    : TextButton(
-                        onPressed: () => setState(() => _budget = null),
-                        child: const Text('Clear budget filter'),
+                    : Wrap(
+                        alignment: WrapAlignment.center,
+                        spacing: 8,
+                        runSpacing: 8,
+                        children: [
+                          if (mapsSearch != null) ...[
+                            mapsSearch,
+                            OutlinedButton.icon(
+                              onPressed: () => showAddPlace(
+                                context,
+                                state,
+                                initialDish: cravingPhrase(dish, area),
+                                parentTitle: 'Cravings',
+                              ),
+                              icon: const Icon(Icons.add_rounded),
+                              label: const Text('Add a Place'),
+                            ),
+                          ],
+                          if (_budget != null)
+                            TextButton(
+                              onPressed: () => setState(() => _budget = null),
+                              child: const Text('Clear budget filter'),
+                            ),
+                        ],
                       ),
               )
             else
@@ -289,6 +323,8 @@ class _ResultsBar extends StatelessWidget {
     required this.dish,
     required this.area,
     required this.count,
+    required this.approximate,
+    required this.mapsSearch,
     required this.budget,
     required this.onBudget,
   });
@@ -297,6 +333,8 @@ class _ResultsBar extends StatelessWidget {
   final String dish;
   final DiningArea area;
   final int count;
+  final bool approximate;
+  final Widget? mapsSearch;
   final int? budget;
   final ValueChanged<int?> onBudget;
 
@@ -311,7 +349,9 @@ class _ResultsBar extends StatelessWidget {
         Semantics(
           header: true,
           child: Text(
-            dish.isEmpty ? 'Explore nearby' : 'Matches for “$dish”',
+            dish.isEmpty
+                ? 'Explore nearby'
+                : '${approximate ? 'Close matches' : 'Matches'} for “$dish”',
             style: editorial(35),
           ),
         ),
@@ -359,13 +399,7 @@ class _ResultsBar extends StatelessWidget {
             ),
           ),
         ),
-        if (dish.isNotEmpty)
-          FilledButton.icon(
-            onPressed: () =>
-                openLink(context, dishMapsUrl(dish, area), 'Google Maps'),
-            icon: const Icon(Icons.map_outlined, size: 19),
-            label: const Text('Search Google Maps'),
-          ),
+        ?mapsSearch,
       ],
     );
     return LayoutBuilder(

@@ -1,6 +1,6 @@
 # Plate Notes
 
-Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The catalog covers 37 branches across Davao City, Tagum, Maco, Pantukan, and Digos. Cravings and Add a Place use those five areas, with Davao City as the default. Both people open the same link and start with the same catalog. Saved places, visits, dish tags, and photos live in each person’s browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
+Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The catalog covers 62 branches across Davao City, Tagum, Maco, Pantukan, and Digos. Cravings and Add a Place use those five areas, with Davao City as the default. Both people open the same link and start with the same catalog. Saved places, visits, dish tags, and photos live in each person’s browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
 
 ## Run and test
 
@@ -15,7 +15,9 @@ python tool/build_web.py
 python tool/serve_web.py
 ```
 
-Open [the release preview](http://localhost:8080/Plate-Notes/). The deployable files are in `build/web`. The build script bundles CanvasKit and generates a versioned service worker from the release’s assets. Keep the first visit online until offline setup finishes. In desktop browser developer tools, the Application panel shows whether the page is controlled by the service worker. Once it is, go offline and reload to test local search and the journal. Cravings searches the bundled menus and your saved dishes. Use Search Google Maps to see the broader live results for the selected area.
+Open [the release preview](http://localhost:8080/Plate-Notes/). The deployable files are in `build/web`. The build script bundles CanvasKit and generates a versioned service worker from the release’s assets. Keep the first visit online until offline setup finishes. In desktop browser developer tools, the Application panel shows whether the page is controlled by the service worker. Once it is, go offline and reload to test local search and the journal.
+
+Cravings searches bundled menus and saved dishes in the selected area. It accepts common spellings such as `pansit` and `bbq` and shows close matches for a single typo when there are no direct matches. Use **Search Google Maps** for live discovery. From an empty search, **Add a Place** opens the form with the dish tag filled in so you can find it again later.
 
 To preview the root path or a different repository name, pass `--base-href=/` or `--base-href=/your-repo/` to `tool/build_web.py`. The preview server reads that path from the built index.
 
