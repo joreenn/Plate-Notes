@@ -15,7 +15,11 @@ if ('serviceWorker' in navigator) {
     }
     controlled = Boolean(navigator.serviceWorker.controller);
   });
-  document.getElementById('plate-reload')?.addEventListener('click', () => location.reload());
+  document.getElementById('plate-reload')?.addEventListener('click', () => {
+    const update = new URL('refresh.html', base);
+    update.searchParams.set('requested', Date.now());
+    location.assign(update.href);
+  });
   navigator.serviceWorker.register(new URL('sw.js', base), {
     scope: base.pathname,
     updateViaCache: 'none',

@@ -25,7 +25,7 @@ To preview the root path or a different repository name, pass `--base-href=/` or
 2. Push to `main` with `git push origin main`, or open **Actions → Deploy Plate Notes to GitHub Pages → Run workflow** on `main`. The workflow detects the Pages base path, builds `build/web`, and deploys the artifact.
 3. After deployment succeeds, open [Plate Notes on GitHub Pages](https://joreenn.github.io/Plate-Notes/). Use **Enforce HTTPS** in the Pages settings when the option is available. [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-Keep using the same HTTPS URL for updates. Once the new release finishes caching, tap **Reload** when Plate Notes shows the update prompt. If an older screen is stuck, open [Update Plate Notes](https://joreenn.github.io/Plate-Notes/refresh.html) online in the same browser profile. Updates replace the app cache and keep personal data in IndexedDB. Clearing website data or using a different browser profile can leave you with an empty journal.
+Keep using the same HTTPS URL for updates. Once the new release finishes caching, tap **Update** when Plate Notes shows the update prompt. If an older screen is stuck, open [Update Plate Notes](https://joreenn.github.io/Plate-Notes/refresh.html) online in the same browser profile. Updates replace the app cache and keep personal data in IndexedDB. Clearing website data or using a different browser profile can leave you with an empty journal.
 
 ## Install on both phones
 
