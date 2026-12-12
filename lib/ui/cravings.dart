@@ -316,7 +316,9 @@ class _ResultsBar extends StatelessWidget {
           ),
         ),
         Text(
-          '$count ${count == 1 ? 'place' : 'places'} in ${area.label}',
+          dish.isEmpty
+              ? '$count ${count == 1 ? 'place' : 'places'} in ${area.label}'
+              : '$count ${count == 1 ? 'match' : 'matches'} in Plate Notes · ${area.label}',
           style: const TextStyle(color: InkColors.muted, fontSize: 14),
         ),
       ],

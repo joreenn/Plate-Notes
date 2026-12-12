@@ -76,6 +76,247 @@
       ]
     },
     {
+      "id": "davao-nonki-dgt",
+      "name": "Nonki Japanese Restaurant",
+      "branch": "Davao Global Township",
+      "area": "Davao City",
+      "neighborhood": "Matina",
+      "address": "Davao Global Township, Matina, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/zmyf/nonki-japanese-restaurant-dgt-davao",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 615},
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"], "minPhp": 680},
+        {"name": "Ramen with Spicy Beef", "tags": ["ramen", "spicy beef ramen"], "minPhp": 510}
+      ]
+    },
+    {
+      "id": "davao-shichiryu-obrero",
+      "name": "Shichiryu Ramen House",
+      "branch": "Obrero",
+      "area": "Davao City",
+      "neighborhood": "Obrero",
+      "address": "210 P. Sobrecarey Street, Obrero, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/k79j/shichiryu-house-of-authentic-ramen-obrero",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shichiryu", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 499},
+        {"name": "Hakata", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 499},
+        {"name": "Spicy Dragon", "tags": ["ramen", "spicy ramen"], "minPhp": 561}
+      ]
+    },
+    {
+      "id": "davao-shichiryu-bajada",
+      "name": "Shichiryu Ramen House",
+      "branch": "SK Complex",
+      "area": "Davao City",
+      "neighborhood": "Bajada",
+      "address": "SK Complex, J.P. Laurel Avenue, Bajada, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/lgrh/shichiryu-house-of-authentic-ramen-sk-complex",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Ryu Ramen", "tags": ["ramen"], "minPhp": 460},
+        {"name": "Tempura Ramen", "tags": ["ramen", "tempura"], "minPhp": 460},
+        {"name": "Miso Ramen", "tags": ["ramen", "miso"], "minPhp": 460}
+      ]
+    },
+    {
+      "id": "davao-shichiryu-ecoland",
+      "name": "Shichiryu Ramen House",
+      "branch": "Ecoland",
+      "area": "Davao City",
+      "neighborhood": "Ecoland",
+      "address": "Villa Oro Building, Ecoland Drive, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/beik/shichiryu-house-of-authentic-ramen-ecoland",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shichiryu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 499},
+        {"name": "Tantan Ramen", "tags": ["ramen", "tantanmen", "spicy ramen"], "minPhp": 499},
+        {"name": "Shichiryu Chicken", "tags": ["ramen", "chicken ramen"], "minPhp": 499},
+        {"name": "Spicy Dragon", "tags": ["ramen", "spicy ramen"], "minPhp": 561}
+      ]
+    },
+    {
+      "id": "davao-shichiryu-san-pedro",
+      "name": "Shichiryu Ramen House",
+      "branch": "San Pedro",
+      "area": "Davao City",
+      "neighborhood": "Poblacion",
+      "menuSource": "https://www.foodpanda.ph/restaurant/sn7e/shichiryu-house-of-authentic-ramen-san-pedro",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shichiryu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 666},
+        {"name": "Shichiryu Chicken", "tags": ["ramen", "chicken ramen"], "minPhp": 624},
+        {"name": "Vegan Ramen", "tags": ["ramen", "vegan"], "minPhp": 467}
+      ]
+    },
+    {
+      "id": "davao-shichiryu-bangkal",
+      "name": "Shichiryu Ramen House",
+      "branch": "Bangkal",
+      "area": "Davao City",
+      "neighborhood": "Bangkal",
+      "menuSource": "https://www.foodpanda.ph/restaurant/ov47/shichiryu-house-of-authentic-ramen-bangkal",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shichiryu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 499},
+        {"name": "Hakata Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 499},
+        {"name": "Spicy Dragon", "tags": ["ramen", "spicy ramen"], "minPhp": 561}
+      ]
+    },
+    {
+      "id": "davao-sunahama-mabini",
+      "name": "Sunahama Noodle Bar",
+      "branch": "Mabini",
+      "area": "Davao City",
+      "neighborhood": "Poblacion",
+      "address": "Mabini Commercial Complex, F. Torres Street, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/q9gc/sunahama-noodle-bar-mabini",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Black Garlic Tonkotsu", "tags": ["ramen", "black garlic ramen", "pork ramen", "tonkotsu"], "minPhp": 230, "fromPhp": true},
+        {"name": "Tantanmen", "tags": ["ramen", "spicy ramen"], "minPhp": 240, "fromPhp": true},
+        {"name": "Tori Ramen", "tags": ["ramen", "chicken ramen"], "minPhp": 210, "fromPhp": true},
+        {"name": "Pork Tonkotsu", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 210, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-ramenikko-tiongko",
+      "name": "Ramenikko Ramen House",
+      "branch": "Tiongko Avenue",
+      "area": "Davao City",
+      "neighborhood": "Poblacion",
+      "address": "Tiongko Avenue corner V. Mapa Street, Davao City",
+      "menuSource": "https://www.trending.ph/2025/02/ultimate-guide-10-best-ramen-in-davao-city-2025/",
+      "locationSource": "https://davaoportal.com/business/ramenikko/",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Saburo Butao", "tags": ["ramen", "black garlic ramen", "tonkotsu"]},
+        {"name": "Tantanmen", "tags": ["ramen", "spicy ramen"]},
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"]}
+      ]
+    },
+    {
+      "id": "davao-taberu-coral-quays",
+      "name": "Taberu Ramen",
+      "branch": "The Coral Quays",
+      "area": "Davao City",
+      "neighborhood": "Poblacion",
+      "address": "Door 2, The Coral Quays, V. Mapa Street, Davao City",
+      "menuSource": "https://restaurantguru.com/Taberu-Ramen-Davao-City/menu",
+      "locationSource": "https://www.restaurants10.com/PH/Davao-City/2215125905220415/Taberu-Ramen",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"]},
+        {"name": "Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"]}
+      ]
+    },
+    {
+      "id": "davao-ramen-ju-bambu",
+      "name": "Ramen-Ju On The Go",
+      "branch": "Bambu Estate",
+      "area": "Davao City",
+      "address": "Bambu Estate Subdivision, Davao–Bukidnon Road, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/fizb/ramen-ju-on-the-go",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 360, "fromPhp": true},
+        {"name": "Tempura Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "tempura", "shoyu"], "minPhp": 320, "fromPhp": true},
+        {"name": "Yakiniku Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "yakiniku", "shoyu"], "minPhp": 310, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-ramen-dashi-toril",
+      "name": "Ramen Dashi",
+      "branch": "Toril",
+      "area": "Davao City",
+      "neighborhood": "Toril",
+      "address": "Upper Piedad, Crossing Bayabas, Toril, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/n9wl/ramen-dashi-toril",
+      "locationSource": "https://www.restaurants10.com/PH/Davao-City/416675075600864/RAMEN-DASHI",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Miso Ramen", "tags": ["ramen", "miso"], "minPhp": 325},
+        {"name": "Tonkotsu", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 325},
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"], "minPhp": 325},
+        {"name": "Tantanmen", "tags": ["ramen", "spicy ramen"], "minPhp": 325}
+      ]
+    },
+    {
+      "id": "davao-botejyu-sm-city",
+      "name": "Botejyu",
+      "branch": "SM City Davao",
+      "area": "Davao City",
+      "neighborhood": "Ecoland",
+      "address": "SM City Davao, Quimpo Boulevard, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/mids/botejyu-sm-davao",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Pork Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 546, "fromPhp": true},
+        {"name": "Pork Miso Tonkotsu Ramen", "tags": ["ramen", "miso", "pork ramen", "tonkotsu"], "minPhp": 546, "fromPhp": true},
+        {"name": "Chicken Paitan Ramen with Stewed Minced Chicken", "tags": ["ramen", "chicken ramen", "paitan"], "minPhp": 661, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "davao-hime-matina-crossing",
+      "name": "Hime Japanese Resto Bar",
+      "branch": "Matina Crossing",
+      "area": "Davao City",
+      "neighborhood": "Matina",
+      "address": "Matina Crossing, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/kvcu/hime-japanese-resto-bar-matina-crossing",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"], "minPhp": 339},
+        {"name": "Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 348},
+        {"name": "Miso Ramen", "tags": ["ramen", "miso"], "minPhp": 385}
+      ]
+    },
+    {
+      "id": "davao-kitsune-matina",
+      "name": "Kitsune Japanese Restaurant",
+      "branch": "Matina",
+      "area": "Davao City",
+      "neighborhood": "Matina",
+      "menuSource": "https://www.foodpanda.ph/restaurant/q0lf/kitsune-japanese-restaurant-matina",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Tokyo Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"], "minPhp": 350},
+        {"name": "Hakata Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 350},
+        {"name": "Tantanmen Ramen", "tags": ["ramen", "tantanmen", "spicy ramen"], "minPhp": 350}
+      ]
+    },
+    {
+      "id": "davao-yamashita-damosa",
+      "name": "Yamashita Diner",
+      "branch": "Damosa",
+      "area": "Davao City",
+      "neighborhood": "Lanang",
+      "address": "Damosa, Lanang, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/nr5n/yamashita-diner-damosa",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Tonkotsu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu"], "minPhp": 249},
+        {"name": "Yamashita Ramen", "tags": ["ramen"], "minPhp": 324},
+        {"name": "Tantanmen", "tags": ["ramen", "spicy ramen"], "minPhp": 249}
+      ]
+    },
+    {
+      "id": "davao-oishi-ecoland",
+      "name": "Oishi Ramen Bai",
+      "branch": "Ecoland",
+      "area": "Davao City",
+      "neighborhood": "Ecoland",
+      "address": "Across SM City Davao, Quimpo Boulevard, Ecoland, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/kx4o/oishi-ramen-bai-davao",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shoyu Tonkotsu Premium", "tags": ["ramen", "pork ramen", "soy sauce ramen", "shoyu", "tonkotsu"], "minPhp": 325, "fromPhp": true},
+        {"name": "Tantanmen", "tags": ["ramen", "spicy ramen"], "minPhp": 354, "fromPhp": true},
+        {"name": "White Truffle Ramen", "tags": ["ramen", "truffle"], "minPhp": 474}
+      ]
+    },
+    {
       "id": "tagum-berns-robinsons",
       "name": "Bern’s Halo-Halo & Desserts",
       "branch": "Robinsons Place Tagum",
@@ -142,6 +383,21 @@
       "dishes": [
         {"name": "Lechon Kawali", "tags": ["lechon", "crispy pork belly"], "minPhp": 420},
         {"name": "Chicken & Mojos", "tags": ["fried chicken", "mojos"], "minPhp": 460}
+      ]
+    },
+    {
+      "id": "tagum-yamatoya-magugpo-north",
+      "name": "Ramen Yamatoya",
+      "branch": "Magugpo North",
+      "area": "Tagum",
+      "neighborhood": "Magugpo North",
+      "address": "Mirafuentes Street, Magugpo North, Tagum City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/c00t/ramen-yamatoya",
+      "checkedOn": "2026-12-12",
+      "dishes": [
+        {"name": "Shoyu Ramen", "tags": ["ramen", "soy sauce ramen", "shoyu"], "minPhp": 400},
+        {"name": "Seabura Ramen", "tags": ["ramen", "pork ramen", "shoyu"], "minPhp": 399},
+        {"name": "Tonkotsu Chashu Ramen", "tags": ["ramen", "pork ramen", "tonkotsu", "chashu"], "minPhp": 500}
       ]
     },
     {

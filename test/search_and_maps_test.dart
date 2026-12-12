@@ -204,4 +204,37 @@ void main() {
       expect(place.menu, isNotEmpty);
     }
   });
+
+  test('Davao City ramen finds multiple menu-sourced ramen shops', () async {
+    final catalog = await loadCatalog();
+    final results = searchPlaces(
+      places: catalog,
+      tags: [],
+      visits: [],
+      keyword: 'Ramen',
+      area: DiningArea.davaoCity,
+    );
+
+    expect(results.length, greaterThanOrEqualTo(10));
+    expect(
+      results.map((hit) => hit.place.name).toSet().length,
+      greaterThanOrEqualTo(7),
+    );
+    expect(
+      results.map((hit) => hit.place.id).toSet(),
+      hasLength(results.length),
+    );
+    expect(
+      results.map((hit) => hit.place.id),
+      containsAll([
+        'davao-nonki-autoville',
+        'davao-shichiryu-obrero',
+        'davao-sunahama-mabini',
+      ]),
+    );
+    for (final hit in results) {
+      expect(hit.place.area, DiningArea.davaoCity.label);
+      expect(hit.firstDish?.source, DishSource.menu);
+    }
+  });
 }
