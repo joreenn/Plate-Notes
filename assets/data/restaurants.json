@@ -526,10 +526,119 @@
       ]
     },
     {
+      "id": "davao-talaba-seafood-ulas",
+      "name": "Talaba Seafood House",
+      "branch": "Ulas",
+      "area": "Davao City",
+      "neighborhood": "Ulas",
+      "address": "Ulas, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/sxam/talaba-seafood-house-ulas",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Grilled Tuna Panga", "tags": ["tuna jaw", "grilled fish", "seafood"], "minPhp": 308},
+        {"name": "Grilled Tuna Belly", "tags": ["tuna", "grilled fish", "seafood"], "minPhp": 349},
+        {"name": "Grilled Talaba BBQ on Stick", "tags": ["barbecue", "oysters", "seafood"], "minPhp": 350},
+        {"name": "Grilled Bangus", "tags": ["milkfish", "grilled fish", "seafood"], "minPhp": 298}
+      ]
+    },
+    {
+      "id": "davao-manongs-grill",
+      "name": "Mr. Manong’s Grill House",
+      "area": "Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/qxzy/mr-manongs-grill-house",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Kinilaw", "tags": ["tuna kinilaw", "seafood"], "minPhp": 190},
+        {"name": "Sinuglaw", "tags": ["grilled pork", "fish", "seafood"], "minPhp": 200},
+        {"name": "Seafood Chop Suey", "tags": ["seafood", "chop suey"], "minPhp": 230}
+      ]
+    },
+    {
+      "id": "davao-jepoys-rasay",
+      "name": "Jepoy’s Grill House",
+      "branch": "Rasay Street",
+      "area": "Davao City",
+      "address": "Rasay Street, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/jzp5/jepoys-grill-house-rasay-street",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Tuna Kinilaw", "tags": ["kinilaw", "seafood"], "minPhp": 225},
+        {"name": "Sinuglaw", "tags": ["grilled pork", "tuna", "seafood"], "minPhp": 285},
+        {"name": "Grilled Boneless Bangus with Salsa", "tags": ["milkfish", "grilled fish", "seafood"]},
+        {"name": "Buttered Garlic Shrimp", "tags": ["seafood", "shrimp"], "minPhp": 325}
+      ]
+    },
+    {
+      "id": "davao-mhais-lopez-jaena",
+      "name": "Mhai’s Sweet Treats Food To Go",
+      "branch": "Lopez Jaena Street",
+      "area": "Davao City",
+      "address": "Lopez Jaena Street, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/mtz2/mhais-sweet-treats-food-to-go",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Chicken Pastil (CM-1)", "tags": ["chicken pastil", "pastil"], "minPhp": 40}
+      ]
+    },
+    {
+      "id": "davao-donna-ice-cream-mintal",
+      "name": "Donna Ice Cream",
+      "branch": "Mintal",
+      "area": "Davao City",
+      "neighborhood": "Mintal",
+      "address": "Mintal, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/xaoe/donna-ice-cream-mintal",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Durian Ice Cream", "tags": ["durian", "ice cream", "dessert"]}
+      ]
+    },
+    {
+      "id": "davao-cravings-to-go-dgt",
+      "name": "Cravings To Go",
+      "branch": "Davao Global Township",
+      "area": "Davao City",
+      "address": "Davao Global Township, Matina, Davao City",
+      "menuSource": "https://www.restaurants10.com/PH/Davao-City/931180886735998/Cravings-To-Go-DGT--Davao-Global-Township",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Durian Ice Cream in a Cup", "tags": ["durian ice cream", "dessert"]}
+      ]
+    },
+    {
+      "id": "davao-soi-sm-city",
+      "name": "Soi",
+      "branch": "SM City Davao",
+      "area": "Davao City",
+      "neighborhood": "Ecoland",
+      "address": "Ground Floor, SM City Davao, Quimpo Boulevard, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/gkam/soi-sm-city-davao",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Pomelo Salad Platter", "tags": ["pomelo", "salad"], "minPhp": 958},
+        {"name": "Pad Thai Shrimp Platter", "tags": ["pad thai", "shrimp", "seafood"], "minPhp": 1775}
+      ]
+    },
+    {
+      "id": "davao-italiannis-abreeza",
+      "name": "Italianni’s",
+      "branch": "Abreeza Mall",
+      "area": "Davao City",
+      "neighborhood": "Bajada",
+      "address": "Abreeza Mall, Davao City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/xb5v/italiannis-abreeza-mall-davao",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Shrimp Pomelo Salad", "tags": ["pomelo", "salad", "seafood"], "minPhp": 625, "fromPhp": true},
+        {"name": "Fried Calamari", "tags": ["squid", "seafood"], "minPhp": 725, "fromPhp": true},
+        {"name": "Mussels Lombardi", "tags": ["mussels", "seafood"], "minPhp": 500, "fromPhp": true}
+      ]
+    },
+    {
       "id": "tagum-berns-robinsons",
       "name": "Bern’s Halo-Halo & Desserts",
       "branch": "Robinsons Place Tagum",
-      "area": "Tagum",
+      "area": "Tagum City",
       "neighborhood": "Visayan Village",
       "address": "Robinsons Place Tagum, Visayan Village, Tagum City",
       "menuSource": "https://davaodeoro.gov.ph/berns-halo-halo/",
@@ -542,7 +651,7 @@
       "id": "tagum-gerrys-robinsons",
       "name": "Gerry’s Grill",
       "branch": "Robinsons Place Tagum",
-      "area": "Tagum",
+      "area": "Tagum City",
       "neighborhood": "Visayan Village",
       "address": "Level 2, Robinsons Place Tagum, National Highway, Visayan Village, Tagum City",
       "menuSource": "https://www.gerrysgrill.com/PH",
@@ -558,7 +667,7 @@
       "id": "tagum-omg-lechon-visayan",
       "name": "OMG! Original Lechon Belly",
       "branch": "Visayan Village",
-      "area": "Tagum",
+      "area": "Tagum City",
       "neighborhood": "Visayan Village",
       "address": "National Highway, Visayan Village, Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/omtn/omg-original-lechon-belly-tagum",
@@ -573,7 +682,7 @@
       "id": "tagum-shichiryu-bonifacio",
       "name": "Shichiryu Ramen House",
       "branch": "Bonifacio Street",
-      "area": "Tagum",
+      "area": "Tagum City",
       "address": "Bonifacio Street, Tagum City",
       "menuSource": "https://restaurantguru.com/Shichiryu-Ramen-House-Tagum-City",
       "checkedOn": "2026-12-12",
@@ -585,7 +694,7 @@
       "id": "tagum-weatherbee",
       "name": "Weatherbee",
       "branch": "Tagum",
-      "area": "Tagum",
+      "area": "Tagum City",
       "address": "Tagum City, Davao del Norte",
       "menuSource": "https://www.foodpanda.ph/restaurant/bmd2/weatherbee-tagum",
       "checkedOn": "2026-12-12",
@@ -598,7 +707,7 @@
       "id": "tagum-yamatoya-magugpo-north",
       "name": "Ramen Yamatoya",
       "branch": "Magugpo North",
-      "area": "Tagum",
+      "area": "Tagum City",
       "neighborhood": "Magugpo North",
       "address": "Mirafuentes Street, Magugpo North, Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/c00t/ramen-yamatoya",
@@ -614,7 +723,7 @@
       "name": "SGL Coffee Shop",
       "branch": "Tagum Terminal",
       "address": "Maharlika Street, Santa Cruz Avenue, Tagum City",
-      "area": "Tagum",
+      "area": "Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/vlb0/sgl-coffee-shop-tagum-terminal-vlb0",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -631,7 +740,7 @@
       "branch": "Apokon",
       "neighborhood": "Apokon",
       "address": "Apokon, Tagum City",
-      "area": "Tagum",
+      "area": "Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/xshi/ncafe-apokon-xshi",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -644,7 +753,7 @@
     {
       "id": "tagum-eats-yaka",
       "name": "Eat’s Yaka",
-      "area": "Tagum",
+      "area": "Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/zvsl/eats-yaka-tagum",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -659,7 +768,7 @@
       "branch": "Robinsons Place Tagum",
       "neighborhood": "Visayan Village",
       "address": "Robinsons Place Tagum, Visayan Village, Tagum City",
-      "area": "Tagum",
+      "area": "Tagum City",
       "menuSource": "https://www.foodpanda.ph/restaurant/y9rn/shakeys-pizza-robinsons-place-tagum",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -718,6 +827,62 @@
       "checkedOn": "2026-12-12",
       "dishes": [
         {"name": "Pancit Canton with Rice", "tags": ["pancit", "noodles", "rice meal"]}
+      ]
+    },
+    {
+      "id": "panabo-mang-inasal-gaisano",
+      "name": "Mang Inasal",
+      "branch": "Gaisano Panabo",
+      "area": "Panabo City",
+      "address": "Gaisano Mall, Panabo City, Davao del Norte",
+      "menuSource": "https://www.foodpanda.ph/restaurant/u6ig/mang-inasal-gaisano-panabo",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Chicken Inasal Paa Large (PM1)", "tags": ["chicken inasal", "grilled chicken"], "minPhp": 165, "fromPhp": true},
+        {"name": "Chicken Inasal Solo Fiesta", "tags": ["chicken inasal", "grilled chicken"], "minPhp": 271, "fromPhp": true},
+        {"name": "Extra Creamy Halo-Halo", "tags": ["halo-halo", "dessert"], "minPhp": 89, "fromPhp": true}
+      ]
+    },
+    {
+      "id": "panabo-payag-maria-clara",
+      "name": "Payag Grills & Folk House",
+      "branch": "Maria Clara Resort",
+      "area": "Panabo City",
+      "neighborhood": "San Pedro",
+      "address": "Maria Clara Resort, Wharf Road, San Pedro, Panabo City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/bfej/payag-grills-and-folk-house-panabo",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Chicken Inasal with Rice Set 1", "tags": ["chicken inasal", "grilled chicken"], "minPhp": 350},
+        {"name": "Pork BBQ with Rice Set 2", "tags": ["barbecue", "pork skewers"], "minPhp": 300},
+        {"name": "Beef Hinalang", "tags": ["spicy beef soup", "hinalang"], "minPhp": 400}
+      ]
+    },
+    {
+      "id": "carmen-amodia-balutan",
+      "name": "Amodia Balut and Penoy Store",
+      "branch": "Balutan sa Carmen",
+      "area": "Carmen",
+      "neighborhood": "Ising",
+      "address": "Balutan sa Carmen, Ising, Carmen, Davao del Norte",
+      "menuSource": "https://www.sunstar.com.ph/davao/lifestyle/manlalakbay-biyaheng-davnor",
+      "locationSource": "https://wanderlog.com/place/details/13366414/balutan-sa-carmen-ii",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Grilled Balut", "tags": ["balut", "grilled egg"]}
+      ]
+    },
+    {
+      "id": "mabini-dusit-lubi-plantation",
+      "name": "Dusit Thani Lubi Plantation Resort",
+      "branch": "Pindasan",
+      "area": "Mabini",
+      "neighborhood": "Pindasan",
+      "address": "Pindasan, Mabini, Davao de Oro",
+      "menuSource": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Seafood Barbecue (Private Dining)", "tags": ["seafood", "barbecue"]}
       ]
     },
     {
@@ -803,10 +968,25 @@
       ]
     },
     {
+      "id": "pantukan-magnaga-waters-restaurant",
+      "name": "Magnaga Waters Beach Resort Restaurant",
+      "branch": "Magnaga",
+      "area": "Pantukan",
+      "neighborhood": "Magnaga",
+      "address": "Barangay Magnaga, Pantukan, Davao de Oro",
+      "menuSource": "https://edgedavao.net/bigger-picture/2022/01/bigger-picture-discovering-the-beauty-of-magnaga-waters-beach-resort/",
+      "locationSource": "https://godavaodeoro.com/tourism/beaches-resorts",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Seafood Platter with Grilled Tuna", "tags": ["seafood", "grilled fish", "grilled tuna", "kinilaw"]},
+        {"name": "Seafood Pancit Canton", "tags": ["seafood", "pancit", "noodles"]}
+      ]
+    },
+    {
       "id": "digos-boss-g-roxas",
       "name": "Boss G Digos Finest Lechon",
       "branch": "Roxas Extension",
-      "area": "Digos",
+      "area": "Digos City",
       "address": "Roxas Extension, Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/iu9w/boss-g-digos-finest-lechon-roxas-extension",
       "checkedOn": "2026-12-12",
@@ -818,7 +998,7 @@
       "id": "digos-mang-inasal-digos-2",
       "name": "Mang Inasal",
       "branch": "Digos 2",
-      "area": "Digos",
+      "area": "Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/k5cm/mang-inasal-digos-2",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -832,7 +1012,7 @@
       "id": "digos-shichiryu",
       "name": "Shichiryu House of Authentic Ramen",
       "branch": "Digos",
-      "area": "Digos",
+      "area": "Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/h5p5/shichiryu-house-of-authentic-ramen-digos-h5p5",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -844,7 +1024,7 @@
       "name": "Hapag Digos",
       "branch": "Lim Street",
       "address": "Lim Street, Digos City",
-      "area": "Digos",
+      "area": "Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/xkdo/hapag-digos-lim-street",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -861,7 +1041,7 @@
       "branch": "First Crumb Street",
       "neighborhood": "Zone 2",
       "address": "First Crumb Street, Zone 2, Digos City",
-      "area": "Digos",
+      "area": "Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/jgf9/albertos-pizza-digos-2-first-crumb",
       "checkedOn": "2026-12-12",
       "dishes": [
@@ -874,7 +1054,7 @@
       "id": "digos-chaofan-rizal",
       "name": "Chaofan & Fried Foods Hub",
       "branch": "Rizal Avenue",
-      "area": "Digos",
+      "area": "Digos City",
       "address": "Rizal Avenue, Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/qavb/chaofan-and-fried-foods-hub-rizal-ave",
       "checkedOn": "2026-12-12",
@@ -884,10 +1064,25 @@
       ]
     },
     {
+      "id": "digos-pidoks-sinawilan",
+      "name": "Pidoks",
+      "branch": "Sinawilan",
+      "area": "Digos City",
+      "neighborhood": "Sinawilan",
+      "address": "SeaOil Compound, Purok Bayabas, Digos City",
+      "menuSource": "https://www.foodpanda.ph/restaurant/od0e/pidoks-sinawilan",
+      "checkedOn": "2026-12-13",
+      "dishes": [
+        {"name": "Halo-Halo", "tags": ["halo-halo", "dessert"], "minPhp": 296},
+        {"name": "Bihon Guisado Seafood", "tags": ["seafood", "pancit", "noodles"], "minPhp": 610},
+        {"name": "Sotanghon Seafood", "tags": ["seafood", "noodles"], "minPhp": 625}
+      ]
+    },
+    {
       "id": "digos-yummy-seafoods-san-jose",
       "name": "Yummy Seafoods Restaurant",
       "branch": "San Jose",
-      "area": "Digos",
+      "area": "Digos City",
       "neighborhood": "San Jose",
       "address": "San Jose, Digos City",
       "menuSource": "https://www.foodpanda.ph/restaurant/at2i/yummy-seafoods-restaurant-san-jose",

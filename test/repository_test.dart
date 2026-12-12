@@ -7,6 +7,40 @@ import 'package:plate_notes/repository.dart';
 import 'package:sembast/sembast_memory.dart';
 
 void main() {
+  test(
+    'area preferences survive reopening and stay in their own profile',
+    () async {
+      final firstProfile = newDatabaseFactoryMemory();
+      final secondProfile = newDatabaseFactoryMemory();
+      final firstDatabase = await firstProfile.openDatabase('plate-notes.db');
+      final first = PlateRepository(firstDatabase);
+      final second = PlateRepository(
+        await secondProfile.openDatabase('plate-notes.db'),
+      );
+      addTearDown(second.close);
+      expect((await first.load()).area, DiningArea.davaoCity);
+      expect((await second.load()).area, DiningArea.davaoCity);
+
+      final preference = stringMapStoreFactory
+          .store('preferences')
+          .record('search');
+      await preference.put(firstDatabase, {'area': 'Tagum'});
+      expect((await first.load()).area, DiningArea.tagum);
+      await preference.put(firstDatabase, {'area': 'Digos'});
+      expect((await first.load()).area, DiningArea.digos);
+
+      await first.setArea(DiningArea.carmen);
+      await second.setArea(DiningArea.mabini);
+      await first.close();
+      final reopened = PlateRepository(
+        await firstProfile.openDatabase('plate-notes.db'),
+      );
+      addTearDown(reopened.close);
+      expect((await reopened.load()).area, DiningArea.carmen);
+      expect((await second.load()).area, DiningArea.mabini);
+    },
+  );
+
   test('saves photo bytes and dishes independently of bookmarks', () async {
     final factory = newDatabaseFactoryMemory();
     var repo = PlateRepository(await factory.openDatabase('test-library'));

@@ -1,6 +1,6 @@
 # Plate Notes
 
-Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The catalog covers 62 branches across Davao City, Tagum, Maco, Pantukan, and Digos. Cravings and Add a Place use those five areas, with Davao City as the default. Both people open the same link and start with the same catalog. Saved places, visits, dish tags, and photos live in each person’s browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
+Plate Notes is a Flutter web app for finding dishes, saving restaurants, and keeping a meal journal. The starter catalog focuses on verified Davao City menus and includes branches in the seven other areas listed below. Davao City is the default in Cravings and Add a Place. Both people open the same link and start with the same catalog. Each person’s selected area, saved places, visits, dish tags, and photos stay in their own browser or installed Home Screen app. The photo picker accepts JPEG, PNG, WebP, and GIF images up to 12 MB.
 
 ## Run and test
 
@@ -17,9 +17,24 @@ python tool/serve_web.py
 
 Open [the release preview](http://localhost:8080/Plate-Notes/). The deployable files are in `build/web`. The build script bundles CanvasKit and generates a versioned service worker from the release’s assets. Keep the first visit online until offline setup finishes. In desktop browser developer tools, the Application panel shows whether the page is controlled by the service worker. Once it is, go offline and reload to test local search and the journal.
 
-Cravings searches bundled menus and saved dishes in the selected area. It accepts common spellings such as `pansit` and `bbq` and shows close matches for a single typo when there are no direct matches. Use **Search Google Maps** for live discovery. From an empty search, **Add a Place** opens the form with the dish tag filled in so you can find it again later.
+Cravings searches bundled menus, dish tags, and journal dishes in the selected area. It accepts common spellings such as `pansit` and `bbq` and shows close matches for a single typo when there are no direct matches. From an empty search, **Add a Place** opens the form with the dish tag filled in so you can find it again later.
 
 To preview the root path or a different repository name, pass `--base-href=/` or `--base-href=/your-repo/` to `tool/build_web.py`. The preview server reads that path from the built index.
+
+## Areas and sample searches
+
+Choose an area and type a dish or tap a craving suggestion. **Search Google Maps** uses the full location below and remains available when the local search has zero matches.
+
+| Area | Example Google Maps query |
+| --- | --- |
+| Davao City | `sisig in Davao City, Philippines` |
+| Tagum City | `lechon in Tagum City, Davao del Norte` |
+| Maco | `barbecue in Maco, Davao de Oro` |
+| Panabo City | `chicken inasal in Panabo City, Davao del Norte` |
+| Carmen | `beef pares in Carmen, Davao del Norte` |
+| Digos City | `halo-halo in Digos City, Davao del Sur` |
+| Mabini | `seafood in Mabini, Davao de Oro` |
+| Pantukan | `grilled fish in Pantukan, Davao de Oro` |
 
 ## Publish to GitHub Pages
 

@@ -168,6 +168,20 @@ class _CravingPanel extends StatelessWidget {
   final ValueChanged<DiningArea> onAreaChanged;
   final ValueChanged<String> onSuggested;
 
+  static const _suggestions = [
+    'Sisig',
+    'Lechon',
+    'Ramen',
+    'Grilled tuna panga',
+    'Kinilaw',
+    'Sinuglaw',
+    'Chicken pastil',
+    'Durian ice cream',
+    'Pomelo',
+    'Seafood',
+    'Barbecue',
+  ];
+
   @override
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
@@ -210,7 +224,7 @@ class _CravingPanel extends StatelessWidget {
                 ),
               );
               final areaField = AreaField(area: area, onChanged: onAreaChanged);
-              if (fieldSize.maxWidth < 410 || scale > 1.3) {
+              if (fieldSize.maxWidth < 460 || scale > 1.3) {
                 return Column(
                   children: [dishField, const SizedBox(height: 10), areaField],
                 );
@@ -269,7 +283,7 @@ class _CravingPanel extends StatelessWidget {
                         ),
                       ),
                     ),
-                    for (final suggestion in ['Sisig', 'Lechon', 'Ramen'])
+                    for (final suggestion in _suggestions)
                       ChoiceChip(
                         label: Text(suggestion),
                         selected:

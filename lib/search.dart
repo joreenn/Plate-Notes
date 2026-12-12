@@ -10,6 +10,7 @@ final _searchLeadIn = RegExp(
 final _nearMe = RegExp(r' (?:near me|nearby)$');
 
 String cravingPhrase(String text, DiningArea area) {
+  final label = normalizeKeyword(area.label);
   final phrase = normalizeKeyword(text)
       .replaceFirst(RegExp(r'\?+$'), '')
       .replaceFirst(_searchLeadIn, '')
@@ -19,7 +20,8 @@ String cravingPhrase(String text, DiningArea area) {
     normalizeKeyword(area.mapsLocation),
     normalizeKeyword(area.mapsLocation.replaceAll(',', '')),
     normalizeKeyword(area.mapsLocation.split(',').first),
-    normalizeKeyword(area.label),
+    label,
+    label.replaceFirst(RegExp(r' city$'), ''),
   }) {
     for (final preposition in [' in ', ' near ', ' around ', ' ']) {
       final suffix = '$preposition$location';

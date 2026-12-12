@@ -14,11 +14,14 @@ String newId() => List.generate(
 String tidy(String text) => text.trim().replaceAll(RegExp(r'\s+'), ' ');
 
 enum DiningArea {
-  davaoCity('Davao City', 'Davao City'),
-  tagum('Tagum', 'Tagum City, Davao del Norte'),
+  davaoCity('Davao City', 'Davao City, Philippines'),
+  tagum('Tagum City', 'Tagum City, Davao del Norte'),
   maco('Maco', 'Maco, Davao de Oro'),
-  pantukan('Pantukan', 'Pantukan, Davao de Oro'),
-  digos('Digos', 'Digos City, Davao del Sur');
+  panabo('Panabo City', 'Panabo City, Davao del Norte'),
+  carmen('Carmen', 'Carmen, Davao del Norte'),
+  digos('Digos City', 'Digos City, Davao del Sur'),
+  mabini('Mabini', 'Mabini, Davao de Oro'),
+  pantukan('Pantukan', 'Pantukan, Davao de Oro');
 
   const DiningArea(this.label, this.mapsLocation);
 
@@ -37,9 +40,11 @@ enum DiningArea {
     }
     return switch (text) {
       'davao' || 'davao city, davao del sur' => davaoCity,
-      'tagum city' || 'tagum, davao del norte' => tagum,
-      'digos city' || 'digos, davao del sur' => digos,
+      'tagum' || 'tagum, davao del norte' => tagum,
+      'panabo' || 'panabo, davao del norte' => panabo,
+      'digos' || 'digos, davao del sur' => digos,
       'maco, compostela valley' => maco,
+      'mabini, compostela valley' => mabini,
       'pantukan, compostela valley' => pantukan,
       _ => null,
     };
@@ -140,7 +145,7 @@ class Place {
 
   String get location => <String>[
     branch,
-    area,
+    DiningArea.fromText(area)?.label ?? area,
   ].where((part) => part.isNotEmpty).toSet().join(' · ');
 
   Map<String, Object?> toLocalRecord() => {
