@@ -20,6 +20,8 @@
     #launch img { margin: 0 auto 14px; width: 56px; height: 56px; border-radius: 14px; }
     #launch strong { font: normal 30px Georgia, serif; }
     #launch p { margin: 7px 18px 0; font: 15px system-ui, sans-serif; color: #675b4e; }
+    #plate-update { position: fixed; z-index: 3; inset-block-start: max(12px, env(safe-area-inset-top)); inset-inline-end: max(12px, env(safe-area-inset-right)); padding: 6px 6px 6px 12px; border: 1px solid #e5d8c7; border-radius: 12px; background: #fffcf6; font: 14px system-ui, sans-serif; box-shadow: 0 2px 12px #29231d26; }
+    #plate-reload { min-height: 44px; margin-inline-start: 6px; padding: 0 12px; border: 0; border-radius: 8px; background: #97412b; color: white; font: inherit; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -29,6 +31,9 @@
     <p id="launch-status">Opening your food journal…</p>
   </div>
   <noscript>Enable JavaScript in this browser to open Plate Notes.</noscript>
+  <aside id="plate-update" hidden>
+    <span role="status">Update ready</span><button id="plate-reload" type="button">Reload</button>
+  </aside>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

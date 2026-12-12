@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ed">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Update Plate Notes</title>
+  <style>
+    body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: #faf6ed; color: #29231d; font: 1rem system-ui, sans-serif; }
+    main { width: min(28rem, calc(100% - 3rem)); padding: 2rem 0; }
+    h1 { font: normal 2.3rem Georgia, serif; margin: 1rem 0 .5rem; }
+    p { line-height: 1.5; }
+    img { border-radius: .8rem; }
+    button { min-height: 44px; padding: .55rem 1rem; border: 0; border-radius: .65rem; background: #97412b; color: white; font: inherit; cursor: pointer; }
+  </style>
+</head>
+<body data-release="__RELEASE__">
+  <main>
+    <img src="icons/Icon-192.png" alt="" width="52" height="52">
+    <h1>Update Plate Notes</h1>
+    <p id="status" role="status">Getting the latest release…</p>
+    <button id="retry" type="button" hidden>Try Again</button>
+    <noscript><p>Enable JavaScript in your browser to update Plate Notes.</p></noscript>
+  </main>
+  <script type="module">
+    const app = new URL('./', location.href);
+    const expected = document.body.dataset.release;
+    const status = document.getElementById('status');
+    const retry = document.getElementById('retry');
+
+    function activeRelease() {
+      const controller = navigator.serviceWorker.controller;
+      if (!controller) return Promise.resolve(null);
+      return new Promise((resolve) => {
+        const channel = new MessageChannel();
+        const timer = setTimeout(() => finish(null), 750);
+        const finish = (value) => {
+          clearTimeout(timer);
+          channel.port1.close();
+          resolve(value);
+        };
+        channel.port1.onmessage = (event) => finish(event.data);
+        try {
+          controller.postMessage('plate-notes:release', [channel.port2]);
+        } catch {
+          finish(null);
+        }
+      });
+    }
+
+    async function update() {
+      retry.hidden = true;
+      status.textContent = 'Getting the latest release…';
+      try {
+        if (!('serviceWorker' in navigator)) {
+          status.textContent = 'This browser cannot install the offline release.';
+          return;
+        }
+        if (await activeRelease() !== expected) {
+          const registration = await navigator.serviceWorker.register(new URL('sw.js', app), {
+            scope: app.pathname,
+            updateViaCache: 'none',
+          });
+          await registration.update();
+          const deadline = Date.now() + 30000;
+          while (await activeRelease() !== expected) {
+            if (Date.now() >= deadline) throw new Error('Update timed out');
+            await new Promise((resolve) => setTimeout(resolve, 250));
+          }
+        }
+        location.replace(app.href);
+      } catch {
+        status.textContent = 'Couldn’t finish the update. Check your connection, then try again.';
+        retry.hidden = false;
+      }
+    }
+
+    retry.addEventListener('click', update);
+    update();
+  </script>
+</body>
+</html>

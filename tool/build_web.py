@@ -21,7 +21,7 @@ def install_worker(output):
         relative = file.relative_to(output)
         if any(part.startswith(".") for part in relative.parts):
             continue
-        if file.name in {"sw.js", "flutter_service_worker.js"} or file.suffix in {".map", ".symbols"}:
+        if file.name in {"sw.js", "flutter_service_worker.js", "refresh.html"} or file.suffix in {".map", ".symbols"}:
             continue
         # The JS release uses CanvasKit on Chromium and Safari.
         if relative.parts[0] == "canvaskit" and (
@@ -44,6 +44,8 @@ def install_worker(output):
     release = digest.hexdigest()[:20]
     worker = template.replace("__RELEASE__", json.dumps(release)).replace("__FILES__", json.dumps(assets))
     (output / "sw.js").write_text(worker, encoding="utf-8")
+    refresh = (ROOT / "web/refresh.html").read_text(encoding="utf-8")
+    (output / "refresh.html").write_text(refresh.replace("__RELEASE__", release), encoding="utf-8")
     print(f"Offline release {release} includes {len(assets)} files in {output}")
 
 

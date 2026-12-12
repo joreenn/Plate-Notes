@@ -7,6 +7,15 @@ window.addEventListener('flutter-first-frame', () => {
 
 const base = new URL(document.baseURI);
 if ('serviceWorker' in navigator) {
+  let controlled = Boolean(navigator.serviceWorker.controller);
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (controlled) {
+      const update = document.getElementById('plate-update');
+      if (update) update.hidden = false;
+    }
+    controlled = Boolean(navigator.serviceWorker.controller);
+  });
+  document.getElementById('plate-reload')?.addEventListener('click', () => location.reload());
   navigator.serviceWorker.register(new URL('sw.js', base), {
     scope: base.pathname,
     updateViaCache: 'none',
